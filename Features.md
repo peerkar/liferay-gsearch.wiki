@@ -6,7 +6,7 @@
 * Autocompletion using aggregate query suggestions (phrase and completion suggesters)
 * Automatic alternate search 
 * Support for Boolean operators and Lucene syntax
-* Configurable:
+* JSON configuration for:
     * Asset types to search for
     * Facets to retrieve
     * Sort fields
@@ -18,5 +18,5 @@
   *  Geolocation
 * Possibility to highlight result items based on your criteria.
 * Ability to include non-Liferay resources in the search results
-* Easy and fast extendability
+* Extendable
 * It's fast
