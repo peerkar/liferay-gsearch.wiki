@@ -11,5 +11,7 @@
 * Configuration 
 * Changelog
 
+## Credits
 
+* Contributors
 
