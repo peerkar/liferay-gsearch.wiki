@@ -20,6 +20,7 @@
 * [Adding Support for New Asset Types](https://github.com/peerkar/liferay-gsearch/wiki/Adding-Support-for-New-Asset-Types)
 * [Adding Or Overriding a Result Item Processor](https://github.com/peerkar/liferay-gsearch/wiki/Adding-Or-Overriding-a-Result-Item-Processor)
 * [Building from Source](https://github.com/peerkar/liferay-gsearch/wiki/Building-from-Source)
+* [Embedding Search Field in Your Theme](https://github.com/peerkar/liferay-gsearch/wiki/Embedding-Search-Field-in-Theme)
 * [Make non Liferay Index Documents Findable](https://github.com/peerkar/liferay-gsearch/wiki/Make-non-Liferay-Index-Documents-Findable)
 
 ## Credits
