@@ -10,7 +10,7 @@ Additionally there is a sample for supporting a non Liferay asset type. This mea
 To add support for a new asset type:
 
 1. Create a new module
-1. Create a service component implementing __fi.soveltia.liferay.gsearch.core.api.results.item.ResultItemBuilder__ interface (see samples in *core-impl* module)
+1. Create a service component implementing [ResultItemBuilder](https://github.com/peerkar/liferay-gsearch/blob/master/gsearch-core-api/src/main/java/fi/soveltia/liferay/gsearch/core/api/results/item/ResultItemBuilder.java) interface (see samples in *core-impl* module)
 1. Add two asset type localizations for selection menu and result view in gsearch-core-impl/resources/Language.properties.
 1. Add your new type to the asset type selection menu in the Configuration. For example:
 
