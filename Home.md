@@ -9,6 +9,7 @@
 ## Documentation
 
 * Configuration 
+* Changelog
 
 
 
