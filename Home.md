@@ -9,9 +9,10 @@
 
 ## Documentation
 
-* [Configuration](https://github.com/peerkar/liferay-gsearch/wiki/Configuration) 
 * [Changelog](https://github.com/peerkar/liferay-gsearch/wiki/Changelog)
+* [Configuration](https://github.com/peerkar/liferay-gsearch/wiki/Configuration) 
 * [FAQ](https://github.com/peerkar/liferay-gsearch/wiki/FAQ)
+* [Project Modules](https://github.com/peerkar/liferay-gsearch/wiki/Project-Modules)
 
 # Development
 
