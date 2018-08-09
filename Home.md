@@ -14,6 +14,7 @@
 
 # Development
 
+* [Adding a New Query Contributor](https://github.com/peerkar/liferay-gsearch/wiki/Adding-a-New-Query-Contributor)
 * [Adding Support for New Asset Types](https://github.com/peerkar/liferay-gsearch/wiki/Adding-Support-for-New-Asset-Types)
 * [Adding Or Overriding a Result Item Processor](https://github.com/peerkar/liferay-gsearch/wiki/Adding-Or-Overriding-a-Result-Item-Processor)
 * [Building from Source](https://github.com/peerkar/liferay-gsearch/wiki/Building-from-Source)
