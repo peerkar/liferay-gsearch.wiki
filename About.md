@@ -1,4 +1,4 @@
-This is the Google-like search project for Liferay CE & DXP. The code was originally created for the blog series:
+This is the Google-like search application for Liferay CE & DXP. The code was originally created for the blog series:
 
  * [Part 1: Creating a google like search](https://web.liferay.com/web/petteri.karttunen/blog/-/blogs/creating-a-google-like-search)
  * [Part 2: Filter by structure and document type](https://web.liferay.com/web/petteri.karttunen/blog/-/blogs/creating-a-google-like-search-part-ii-filter-by-structure-and-document-type)
@@ -10,3 +10,27 @@ This project has evolved a lot since those days so don't expect the code to matc
 
 This project served many purposes for me. I wanted to experiment with SOY & Metal.JS (which are a really great combination), practise writing for OSGi but most importantly: I wanted to have a highly configurable, alternative search portlet for Liferay having support for Boolean operators and Lucene syntax and many other features currently missing in the standard search portlet, like autocompletion. I wanted to have a search portlet with better control over hits relevancy.
 
+## Features
+
+* Google like appearance and UX
+* Completely ajaxed interface (no page transitions)
+* 3 selectable search result layouts (image card layout available for files / image)
+* Sortable search results (not available in default Liferay search)
+* Bookmarkable searches with short urls which can easily be collected to Google Analytics
+* Autocompletion using aggregate query suggestions (phrase and completion suggesters)
+* Automatic alternate search 
+* Support for Boolean operators and Lucene syntax
+* JSON configuration for:
+    * Asset types to search for
+    * Facets to retrieve
+    * Sort fields
+    * Fields to search for and their boosting
+    * Suggesters
+    * etc.
+* Possibility to use contextual information to improve relevancy. Current modules:
+  *  Audience targeting
+  *  Geolocation
+* Possibility to highlight result items based on your criteria.
+* Ability to include non-Liferay resources in the search results
+* Extendable
+* It's fast
