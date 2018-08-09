@@ -5,12 +5,12 @@
 * What is GSearch?
 * Compatibility Matrix
 * [Installation Instructions](https://github.com/peerkar/liferay-gsearch/wiki/Installation-Instructions)
+* [Configuration instructions](https://github.com/peerkar/liferay-gsearch/wiki/Configuration-Instructions) 
 
 ## Documentation
 
-* Configuration 
-* Changelog
-* FAQ
+* [Changelog](https://github.com/peerkar/liferay-gsearch/wiki/Changelog)
+* [FAQ](https://github.com/peerkar/liferay-gsearch/wiki/FAQ)
 
 # Development
 
@@ -19,4 +19,3 @@
 ## Credits
 
 * Contributors
-
