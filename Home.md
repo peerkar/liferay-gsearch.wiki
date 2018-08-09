@@ -4,7 +4,6 @@
 
 * [About](https://github.com/peerkar/liferay-gsearch/wiki/About)
 * [Compatibility Matrix](https://github.com/peerkar/liferay-gsearch/wiki/Compatibility-Matrix)
-* [Quick Installation Guide](https://github.com/peerkar/liferay-gsearch/wiki/Installation-Instructions)
 * [Full Installation Instructions](https://github.com/peerkar/liferay-gsearch/wiki/Installation-Instructions)
 
 ## Documentation
