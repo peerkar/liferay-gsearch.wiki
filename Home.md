@@ -10,6 +10,7 @@
 
 * Configuration 
 * Changelog
+* FAQ
 
 # Development
 
