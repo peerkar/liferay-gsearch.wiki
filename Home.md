@@ -2,9 +2,10 @@
 
 ## Get Started
 
-* [What Is GSearch?](https://github.com/peerkar/liferay-gsearch/wiki/What-Is-GSearch%3F)
+* [About](https://github.com/peerkar/liferay-gsearch/wiki/About)
 * [Compatibility Matrix](https://github.com/peerkar/liferay-gsearch/wiki/Compatibility-Matrix)
-* [Installation Instructions](https://github.com/peerkar/liferay-gsearch/wiki/Installation-Instructions)
+* [Quick Installation Guide](https://github.com/peerkar/liferay-gsearch/wiki/Installation-Instructions)
+* [Full Installation Instructions](https://github.com/peerkar/liferay-gsearch/wiki/Installation-Instructions)
 
 ## Documentation
 
