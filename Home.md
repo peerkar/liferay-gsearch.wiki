@@ -14,7 +14,7 @@
 
 # Development
 
-* [Adding Support for new Asset Types](https://github.com/peerkar/liferay-gsearch/wiki/Adding Support for new Asset Types)
+* [Adding Support for new Asset Types](https://github.com/peerkar/liferay-gsearch/wiki/Adding_Support_for_new_Asset_Types)
 * [Building from Source](https://github.com/peerkar/liferay-gsearch/wiki/Building-from-Source)
 
 ## Credits
