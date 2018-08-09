@@ -1,4 +1,6 @@
-For building the project modules you'll need a *Liferay Workspace* environment. Please note that project modules are intended to be placed in __*liferay-gsearch*__ subfolder of Liferay workspace. If you want to change that, you have to modify the depending project paths correspondingly in __*build.gradle*__ files.
+For building the project modules you'll need a *Liferay Workspace* environment. 
+
+Please note that project modules are intended to be placed in __*liferay-gsearch*__ subfolder of Liferay workspace modules folder. If you want to change that, you have to modify the depending project paths correspondingly in __*build.gradle*__ files.
 
 To build project modules from source:
 
