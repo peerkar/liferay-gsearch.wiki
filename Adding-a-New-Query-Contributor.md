@@ -6,4 +6,4 @@ Steps to create a new contributor:
 2. Create a service component implementing [QueryContributor](https://github.com/peerkar/liferay-gsearch/blob/master/gsearch-core-api/src/main/java/fi/soveltia/liferay/gsearch/core/api/query/contributor/QueryContributor.java) interface.
 3. Deploy the module and refresh the *core-impl* bundle in case of problems
 
-See sample in [iferay GSearch Audience Targeting Query Contributor](https://github.com/peerkar/liferay-gsearch/tree/master/gsearch-query-contributor-audience-targeting).
+See sample in [Liferay GSearch Audience Targeting Query Contributor](https://github.com/peerkar/liferay-gsearch/tree/master/gsearch-query-contributor-audience-targeting).
