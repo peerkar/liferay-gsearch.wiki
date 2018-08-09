@@ -1,10 +1,8 @@
-
-
-# Configuration <a name="Configuration"></a>
+## General
 
 Every Liferay GSearch module has its' own configuration which can be found in Control Panel -> Configuration -> System Settings -> Other.
 
-There's some information below but the ultimate source of information is the source code of this application and Elasticsearch documentation. 
+There's some basic documentation below but the ultimate source of information is the source code of this application and Elasticsearch documentation. 
 
 If you are having problems with configuration (portlet stops working) it's usually because of malformed JSON. Please see the Tomcat log first, if you're having problems.  
 
