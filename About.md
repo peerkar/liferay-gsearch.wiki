@@ -6,11 +6,11 @@ This is the Google-like search application for Liferay CE & DXP. The code was or
  * [Part 4: Query tuning and Lucene syntax](https://web.liferay.com/web/petteri.karttunen/blog/-/blogs/creating-a-google-like-search-part-iv-query-tuning-and-lucene-syntax)
  * [Part 5: Finale](https://web.liferay.com/web/petteri.karttunen/blog/-/blogs/creating-a-google-like-search-part-v-finale)
 
-This project has evolved a lot since those days so don't expect the code to match the blog anymore.
+A lot has evolved since those days so don't expect the code to match the blog anymore.
 
 This project served many purposes for me. I wanted to experiment with SOY & Metal.JS (which are a really great combination), practise writing for OSGi but most importantly: I wanted to have a highly configurable, alternative search portlet for Liferay having support for Boolean operators and Lucene syntax and many other features currently missing in the standard search portlet, like autocompletion. I wanted to have a search portlet with better control over hits relevancy.
 
-## Features
+## Application Features
 
 * Google like appearance and UX
 * Completely ajaxed interface (no page transitions)
