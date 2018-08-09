@@ -15,6 +15,7 @@
 # Development
 
 * [Adding Support for new Asset Types](https://github.com/peerkar/liferay-gsearch/wiki/Adding_Support_for_new_Asset_Types)
+* [Adding Or Overriding a Result Item Processor](https://github.com/peerkar/liferay-gsearch/wiki/Adding_Or_Overriding_a_Result_Item_Processor)
 * [Building from Source](https://github.com/peerkar/liferay-gsearch/wiki/Building-from-Source)
 
 ## Credits
