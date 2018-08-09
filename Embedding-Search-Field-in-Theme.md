@@ -1,4 +1,5 @@
-# Embedding Search Field into a Theme <a name="Search_Field"></a>
+# Embedding Search Field into a Theme
+
 Download the following jar from [latest folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest) and deploy:
 
 * fi.soveltia.liferay.gsearch.mini.web-VERSION.jar
