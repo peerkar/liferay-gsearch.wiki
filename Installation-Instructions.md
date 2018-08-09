@@ -1,7 +1,3 @@
-
-
-# Full Installation Guide <a name="Full_Installation_Guide"></a>
-
 ## Updating Note
 
 Whenever updating the modules, please __remove the old ones  before deploying the new ones__. API is evolving so there might be compatibility issues with using the old ones with the new ones.
@@ -10,10 +6,9 @@ The binaries in the binaries/latest folder should always be compatible with each
 
 Also, please check the configuration file for changes. Preferably put the sample configuration file in the [latest folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest/) to the osgi/configs folder.
 
+## Step 1
 
-## Step 1 <a name="Installation_1"></a>
-
-### Option 1 (The Easy Way) 
+Find out the compatible module versions in [Compatibility Matrix](https://github.com/peerkar/liferay-gsearch/wiki/Compatibility-Matrix).
 
 Download following jars from [latest folder](https://github.com/peerkar/liferay-gsearch/tree/master/latest) and deploy:
 
@@ -53,7 +48,7 @@ Please see again from Gogo shell that it's deployed properly. Please note that c
  If you get errors in log and search doesn't work, please restart portal so that new adapter loads correctly.
 
 
-## Step 3 - Configuration <a name="Installation_3"></a>
+## Step 3 - Configuration
 
 After succesfully deploying the modules portlet has to be configured. Otherwise it doesn't work.
 
@@ -76,7 +71,7 @@ If you were transitioning from embedded Elasticsearch server to standalone serve
 
 To be sure that index type mappings have been refreshed please aldo restart the portal and Elasticsearch server and you are ready to go.
 
-# Enabling Audience Targeting Query Contributor <a name="Audience_Targeting_Contributor"></a>
+## Enabling Audience Targeting Query Contributor <a name="Audience_Targeting_Contributor"></a>
 
 Download the following jar from [latest folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest) and deploy:
 
@@ -86,7 +81,7 @@ After the module has been installed, please enable that in the portlet configura
 
 With this feature you can boost results falling into current user's user segments. Boost factor can be adjusted in the configuration. Create test segments and contents having those segments and play with the boost to see, how it affects hits relevancy.
 
-# Enabling Geolocation Query Contributor <a name="Geolocation_Contributor"></a>
+## Enabling Geolocation Query Contributor <a name="Geolocation_Contributor"></a>
 
 Download the following jar from [latest folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest) and deploy:
 
@@ -99,7 +94,7 @@ With this feature you can boost results geographically closer to you.
 
 Note that to make this really work to you, you should reindex all with some geodata. The indexer postprocessor allows setting a static IP for that. 
 
-# Enabling Highlighting Result Items by Tag <a name="Result_Item_Highlighter"></a>
+## Enabling Highlighting Result Items by Tag <a name="Result_Item_Highlighter"></a>
 
 Download the following jar from [latest folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest) and deploy:
 
