@@ -1,5 +1,3 @@
-# Screenshots <a name="Screenshots"></a>
-
 ## Basic Usage
 ![Basic Usage](https://github.com/peerkar/liferay-gsearch/blob/master/gsearch-doc/screenshots/basic-usage.gif)
 
