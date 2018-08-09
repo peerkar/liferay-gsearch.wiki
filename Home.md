@@ -11,6 +11,10 @@
 * Configuration 
 * Changelog
 
+# Development
+
+* Building from Source
+
 ## Credits
 
 * Contributors
