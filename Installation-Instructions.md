@@ -6,7 +6,7 @@ The binaries in the binaries/latest folder should always be compatible with each
 
 Also, please check the configuration file for changes. Preferably put the sample configuration file in the [latest folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest/) to the osgi/configs folder.
 
-## Step 1
+## Step 1 - Install Application Modules
 
 Find out the compatible module versions in [Compatibility Matrix](https://github.com/peerkar/liferay-gsearch/wiki/Compatibility-Matrix).
 
