@@ -27,6 +27,12 @@ Check that status of all the modules is active.
 
 ## Step 2 - Install the Custom Elasticsearch Adapter
 
+### Elasticsearch 6
+
+(Coming soon)
+
+### Elasticsearch 2
+
 Using custom adapter is not mandatory but if you want to use the query suggestions and have a full control over query building and relevancy, you need to install this.
 
 Download following jar from [latest folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest) and deploy:
