@@ -10,7 +10,7 @@ Download the modules from [here](https://github.com/peerkar/liferay-gsearch/tree
 
 You can use the application without the custom Elasticsearch adapter but will lose many of the features like suggestions and configurable control over relevancy along QueryStringQuery support.
 
-## DXP 7.0 SP5
+## DXP 7.0 SP5, CE 7.0 GA7
 
 ### Mandatory Modules
 
