@@ -17,7 +17,7 @@ You can use the application without the custom Elasticsearch adapter but will lo
 | Module | Minimum Version |
 | ---- | ---- |
 | gsearch-core-api     | 2.1.0     |
-| gsearch-core-impl    | 2.1.0     |
+| gsearch-core-impl    | 2.1.1     |
 | gsearch-query-api     | 2.1.0     |
 | gsearch-web     | 2.1.1     |
 
