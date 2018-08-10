@@ -1,5 +1,37 @@
-(This page will be updated soon)
+The absolute minimum version requirement for this application is either __Liferay DXP 7.0 SP5 or Liferay 7.0 CE GA5__. 
 
-At least Liferay __DXP SP5__ / fixpack version 28 OR Liferay __CE GA5__
+# Recommended Module Versions by Portal Version
 
-Some of the features require the custom Elasticsearch adapter. If you plan to use that, please also install a standalone Elasticsearch server to be able to configure custom type mappings. Installing a standalone server is recommended anyways.
+Below is a list of recommended module versions by portal version. Newer module versions might work also but there's no guarantee. 
+
+If you are wondering what all those modules are, check the [modules](https://github.com/peerkar/liferay-gsearch/wiki/Project-Modules) page.
+
+Download the modules from [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries). The latest versions are in [latest](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest) folder whereas older versions can be found in the [archive](https://github.com/peerkar/liferay-gsearch/tree/master/binaries).
+
+You can use the application without the custom Elasticsearch adapter but will lose many of the features like suggestions and configurable control over relevancy along QueryStringQuery support.
+
+## DXP 7.0 SP5
+
+### Mandatory Modules
+
+| Module | Minimum Version |
+| ---- | ---- |
+| gsearch-core-api     | 2.1.0     |
+| gsearch-core-impl    | 2.1.0     |
+| gsearch-query-api     | 2.1.0     |
+| gsearch-web     | 2.1.1     |
+
+### Optional Modules
+
+| Module | Minimum Version |
+| ---- | ---- |
+| Custom Elasticsearch Adapter    | GSEARCH-PATCHED-2.1.24    |
+| gsearch-highlight-result-item-by-tag    |  2.1.0    |
+| gsearch-indexer-postprocessor    |  2.1.0    |
+| gsearch-mini-web     | 2.1.0     |
+| gsearch-query-contributor-audience-targeting | 2.1.0 |
+| gsearch-query-contributor-geolocation | 2.1.0 |
+| gsearch-test-theme | 1.0.0 |
+
+
+
