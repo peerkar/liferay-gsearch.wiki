@@ -32,15 +32,14 @@ The following have been tested succesfully with:
 
 ### Optional Modules
 
-| Module | Minimum Version |
+| Module | Minimum Version | Notes |
 | ---- | ---- |
-| Custom Elasticsearch Adapter    | GSEARCH-PATCHED-2.1.24    |
-| gsearch-highlight-result-item-by-tag    |  2.1.0    |
-| gsearch-indexer-postprocessor    |  2.1.0    |
-| gsearch-mini-web     | 2.1.0     |
-| gsearch-query-contributor-audience-targeting | 2.1.0 |
-| gsearch-query-contributor-geolocation | 2.1.0 |
-| gsearch-test-theme | 1.0.0 |
-
+| Custom Elasticsearch Adapter    | GSEARCH-PATCHED-2.1.24    | |
+| gsearch-highlight-result-item-by-tag    |  2.1.0    | |
+| gsearch-indexer-postprocessor    |  2.1.0    | |
+| gsearch-mini-web     | 2.1.0     | |
+| gsearch-query-contributor-audience-targeting | 2.1.0 | DXP only
+| gsearch-query-contributor-geolocation | 2.1.0 | |
+| gsearch-test-theme | 1.0.0 | |
 
 
