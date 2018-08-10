@@ -12,7 +12,7 @@ You can use the application without the custom Elasticsearch adapter but will lo
 
 The absolute minimum version requirement for this application is either Liferay DXP 7.0 SP5 or Liferay 7.0 CE GA6. 
 
-The following have been tested succesfully with:
+Application has been tested succesfully with:
  
 * 7.0 CE GA6 
 * 7.0 CE GA7
