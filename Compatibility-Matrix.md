@@ -1,4 +1,4 @@
-The absolute minimum version requirement for this application is either __Liferay DXP 7.0 SP5 or Liferay 7.0 CE GA5__. 
+The absolute minimum version requirement for this application is either __Liferay DXP 7.0 SP5 or Liferay 7.0 CE GA6__. 
 
 # Recommended Module Versions by Portal Version
 
@@ -10,7 +10,16 @@ Download the modules from [here](https://github.com/peerkar/liferay-gsearch/tree
 
 You can use the application without the custom Elasticsearch adapter but will lose many of the features like suggestions and configurable control over relevancy along QueryStringQuery support.
 
-## DXP 7.0 SP5, CE 7.0 GA7
+## 7.0
+
+The following have been tested succesfully with:
+ 
+* 7.0 CE GA6 
+* 7.0 CE GA7
+* 7.0 DXP SP5
+* 7.0 DXP SP6
+* 7.0 DXP SP7
+* 7.0 DXP SP8
 
 ### Mandatory Modules
 
