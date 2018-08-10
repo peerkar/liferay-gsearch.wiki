@@ -63,6 +63,7 @@ To be sure that index type mappings have been refreshed please aldo restart the 
 
 ## Enabling Audience Targeting Query Contributor
 
+Download a compatible jar version from [binaries folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries) and deploy:
 
 * fi.soveltia.liferay.gsearch.query.contributor.audience.targeting-VERSION.jar
 
