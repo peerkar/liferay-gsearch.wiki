@@ -1,6 +1,6 @@
 # Recommended Module Versions by Portal Version
 
-Below is a list of recommended module versions by portal version. Newer module versions might work also but there's no guarantee. 
+Below is a list of recommended module versions by portal version.
 
 If you are wondering what all those modules are, check the [modules](https://github.com/peerkar/liferay-gsearch/wiki/Project-Modules) page.
 
