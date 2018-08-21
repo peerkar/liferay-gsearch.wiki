@@ -8,6 +8,29 @@ Download the modules from [here](https://github.com/peerkar/liferay-gsearch/tree
 
 You can use the application without the custom Elasticsearch adapter but will lose many of the features like suggestions and configurable control over relevancy along QueryStringQuery support.
 
+## 7.1 DXP
+
+* Tested against DXP GA1
+
+### Mandatory Modules
+
+| Module | Minimum Version |
+| ---- | ---- |
+| gsearch-core-api     | 3.0.0     |
+| gsearch-core-impl    | 3.0.0     |
+| gsearch-query-api     | 3.0.0     |
+| gsearch-web     | 3.0.0     |
+
+### Optional Modules
+
+| Module | Minimum Version | Notes |
+| ---- | ---- | ---- |
+| gsearch-highlight-result-item-by-tag    |  3.0.0    | |
+| gsearch-mini-web     | 3.0.0     | |
+| gsearch-test-theme | 1.0.0 | |
+
+Other optional module will be upgrade when upgraded platform features are available.
+
 ## 7.0
 
 The absolute minimum portal version requirement for this application is either Liferay DXP 7.0 SP5 or Liferay 7.0 CE GA6. 
@@ -41,4 +64,3 @@ Application has been tested succesfully with:
 | gsearch-query-contributor-audience-targeting | 2.1.0 | DXP only |
 | gsearch-query-contributor-geolocation | 2.1.0 | |
 | gsearch-test-theme | 1.0.0 | |
-
