@@ -1,3 +1,9 @@
+## 2018-21-08
+
+* Upgrade to DXP 7.1. Some plugins missing because of still missing platform upgrades
+* Lots of UI optimization
+* Fixed configurationPid typos
+
 ## 2018-08-09
 
 * Fixed configuration sample typo preventing suggester to work
