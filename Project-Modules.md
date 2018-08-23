@@ -32,4 +32,6 @@ This module helps to improve relevancy for contents geographically closer to you
 ## gsearch-elasticsearch-adapter
 A custom Elasticsearch adapter implementing Elasticsearch QueryStringQuery translator into Liferay portal search API. It has also index setting customizations: custom analyzers for keyword suggester and ascii folding filter for the title, description and content fields to better support non-ascii characters (for us non English speaking people).
 
-Please see the adapter in its' [own repo](https://github.com/peerkar/gsearch-elasticsearch-adapter).
+Please see the adapter for 7.0 in its' [own repo](https://github.com/peerkar/gsearch-elasticsearch-adapter).
+
+The for for 7.1 can be found [here] (https://github.com/peerkar/liferay-portal).
