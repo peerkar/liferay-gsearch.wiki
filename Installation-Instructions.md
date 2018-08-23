@@ -27,11 +27,19 @@ Check that status of all the modules is active.
 
 ## Step 2 - Install the Custom Elasticsearch Adapter
 
-### Elasticsearch 6
+Using custom adapter is not mandatory but if you want to use the query suggestions and have a full control over query building and relevancy, you need to install this.
 
-(Coming soon)
+### 7.1
 
-### Elasticsearch 2
+Download following jar from [latest folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest) and deploy:
+
+* com.liferay.portal.search.elasticsearch6.impl-GSEARCH-PATCHED.jar
+
+The current version is based on adapter implementation version 2.0.5.
+
+Notice that you __have to__ install a standalone Elasticsearch 6 server to use the custom adapter. That's because of the analyzer settings, using stemmer filters which are not available in the embedded server.
+
+### 7.0
 
 Using custom adapter is not mandatory but if you want to use the query suggestions and have a full control over query building and relevancy, you need to install this.
 
@@ -39,7 +47,7 @@ Download following jar from [latest folder](https://github.com/peerkar/liferay-g
 
 * com.liferay.portal.search.elasticsearch-VERSION-GSEARCH-PATCHED.jar
 
-Please see again from Gogo shell that it's deployed properly. Please note that custom adapter should disable (stop) the default adapter. It the default adapter stays active, you have to stop or uninstall it.
+Check from Gogo shell that the adapters was deployed properly. Please note that custom adapter should disable (stop) the default adapter. It the default adapter stays active, you have to stop or uninstall it. There might errors in the log when the custom adapter tries to shut down the default adapter.
 
 ```
 > telnet localhost 11311
