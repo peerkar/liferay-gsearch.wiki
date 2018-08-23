@@ -43,7 +43,7 @@ Notice that you __have to__ install a standalone Elasticsearch 6 server to use t
 
 Using custom adapter is not mandatory but if you want to use the query suggestions and have a full control over query building and relevancy, you need to install this.
 
-Download following jar from [latest folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest) and deploy:
+Download following jar from [archive folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/archive) and deploy:
 
 * com.liferay.portal.search.elasticsearch-VERSION-GSEARCH-PATCHED.jar
 
