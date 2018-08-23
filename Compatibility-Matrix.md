@@ -30,6 +30,8 @@ You can use the application without the custom Elasticsearch adapter but will lo
 | gsearch-mini-web     | 3.0.0     | |
 | gsearch-test-theme | 1.0.0 | |
 
+Notice that you need to install a standalone Elasticsearch 6 server to use the custom adapter. That's because of the analyzer settings, using stemmer filters which are not available in the embedded server.
+
 Other optional module will be upgrade when upgraded platform features are available.
 
 ## 7.0
