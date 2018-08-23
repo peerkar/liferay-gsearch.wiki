@@ -25,6 +25,7 @@ You can use the application without the custom Elasticsearch adapter but will lo
 
 | Module | Minimum Version | Notes |
 | ---- | ---- | ---- |
+| com.liferay.portal.search.elasticsearch6.impl-GSEARCH-PATCHED.jar    |  2.0.6    | In the "latest" folder |
 | gsearch-highlight-result-item-by-tag    |  3.0.0    | |
 | gsearch-mini-web     | 3.0.0     | |
 | gsearch-test-theme | 1.0.0 | |
