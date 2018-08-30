@@ -14,16 +14,16 @@ You can use the application without the custom Elasticsearch adapter but will lo
 
 ### Mandatory Modules
 
-| Module | Minimum Version |
+| Module | Recommended Version |
 | ---- | ---- |
 | gsearch-core-api     | 3.0.0     |
-| gsearch-core-impl    | 3.0.0     |
+| gsearch-core-impl    | 3.0.1     |
 | gsearch-query-api     | 3.0.0     |
-| gsearch-web     | 3.0.0     |
+| gsearch-web     | 3.0.1     |
 
 ### Optional Modules
 
-| Module | Minimum Version | Notes |
+| Module | Recommended Version | Notes |
 | ---- | ---- | ---- |
 | com.liferay.portal.search.elasticsearch6.impl-GSEARCH-PATCHED.jar    |  2.0.6    | In the "latest" folder |
 | gsearch-highlight-result-item-by-tag    |  3.0.0    | |
