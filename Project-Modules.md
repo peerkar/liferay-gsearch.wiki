@@ -29,7 +29,7 @@ Audience Targeting module enabling result items boosting if they match current u
 ## gsearch-query-contributor-geolocation
 This module helps to improve relevancy for contents geographically closer to you. This module is using the GSearch QueryContributor API
 
-## gsearch-elasticsearch-adapter
+## Custom Elasticsearch adapter (external repo)
 A custom Elasticsearch adapter implementing Elasticsearch QueryStringQuery translator into Liferay portal search API. It has also index setting customizations: custom analyzers for keyword suggester and ascii folding filter for the title, description and content fields to better support non-ascii characters (for us non English speaking people).
 
 ## 7.0
