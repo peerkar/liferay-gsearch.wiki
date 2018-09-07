@@ -1,4 +1,8 @@
-## 2018-21-08
+## 2018-09-07
+
+* Custom Elasticsearch 6.1.3 adapter for 7.1 now available
+
+## 2018-08-21
 
 * Upgrade to DXP 7.1. Some plugins missing because of still missing platform upgrades
 * Lots of UI optimization
