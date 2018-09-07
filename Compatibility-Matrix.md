@@ -1,12 +1,12 @@
 # Recommended Module Versions by Portal Version
 
-Below is a list of recommended module versions by portal version.
+Below is the list of recommended module versions by portal version.
 
 If you are wondering what all those modules are, check the [modules](https://github.com/peerkar/liferay-gsearch/wiki/Project-Modules) page.
 
-Download the modules from [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries). The latest versions are in [latest](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest) folder whereas older versions can be found in the [archive](https://github.com/peerkar/liferay-gsearch/tree/master/binaries).
+Download the modules from [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries). The latest versions are in [latest](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest) folder whereas older versions can be found in the [archive](https://github.com/peerkar/liferay-gsearch/tree/master/binaries). The collection of modules in the latest folder should always be compatible with each other.
 
-You can use the application without the custom Elasticsearch adapter but will lose many of the features like suggestions and configurable control over relevancy along QueryStringQuery support.
+You can use the application without the custom Elasticsearch adapter but will lose many of the features like suggestions and for the most of all, configurable control over relevancy which comes because of full QueryStringQuery support. Remember to disable the autocompletion features from configuration is you don't use the custom adapter.
 
 ## 7.1 DXP
 
@@ -25,14 +25,14 @@ You can use the application without the custom Elasticsearch adapter but will lo
 
 | Module | Recommended Version | Notes |
 | ---- | ---- | ---- |
-| com.liferay.portal.search.elasticsearch6.impl-GSEARCH-PATCHED.jar    |  2.0.6    | In the "latest" folder |
+| com.liferay.portal.search.elasticsearch6.impl-GSEARCH-PATCHED-2.0.6.jar    |  2.0.6    | |
 | gsearch-highlight-result-item-by-tag    |  3.0.0    | |
 | gsearch-mini-web     | 3.0.0     | |
 | gsearch-test-theme | 1.0.0 | |
 
-Notice that you need to install a standalone Elasticsearch 6 server to use the custom adapter. That's because of the analyzer settings, using stemmer filters which are not available in the embedded server.
+Notice that you __need to install a standalone Elasticsearch 6 server__ to use the custom adapter. That's because of the analyzer settings using stemmer filters which are not available in the embedded server.
 
-Other optional module will be upgrade when upgraded platform features are available.
+Other optional modules, like query contributors will be upgraded when platform features become available in 7.1.
 
 ## 7.0
 
