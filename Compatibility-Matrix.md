@@ -8,7 +8,7 @@ Download the modules from [here](https://github.com/peerkar/liferay-gsearch/tree
 
 You can use the application without the custom Elasticsearch adapter but will lose many of the features like suggestions and for the most of all, configurable control over relevancy which comes because of full QueryStringQuery support. Remember to disable the autocompletion features from configuration is you don't use the custom adapter.
 
-## 7.1 DXP
+## 7.1
 
 * Tested against DXP GA1
 
