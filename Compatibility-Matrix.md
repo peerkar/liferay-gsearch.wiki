@@ -25,7 +25,7 @@ You can use the application without the custom Elasticsearch adapter but will lo
 
 | Module | Recommended Version | Notes |
 | ---- | ---- | ---- |
-| com.liferay.portal.search.elasticsearch6.impl-GSEARCH-PATCHED.jar    |  2.0.6    | For fixpack 2, please use the version 2.0.15 in the binaries folder |
+| com.liferay.portal.search.elasticsearch6.impl-GSEARCH-PATCHED.jar    |  2.0.6    | For DXP fixpack 2, please use the version 2.0.15 in the binaries folder |
 | gsearch-highlight-result-item-by-tag    |  3.0.0    | |
 | gsearch-mini-web     | 3.0.0     | |
 | gsearch-test-theme | 1.0.0 | |
