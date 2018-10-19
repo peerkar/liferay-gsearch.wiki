@@ -1,3 +1,7 @@
+## 2018-10-19
+* Added custom Elasticsearch 6.1.3 adapter for DXP 7.1 GA1 fixpack 2
+ * Fixed analyzer setting for custom suggesters  
+
 ## 2018-09-07
 
 * Custom Elasticsearch 6.1.3 adapter for 7.1 now available
