@@ -42,7 +42,6 @@ If you don't want to use the custom Elasticsearch adapter (loosing much of the s
 ```
 [
 	{
-		"suggesterName": "phrase",
 		"suggesterType": "phrase",
 		"fieldName": "keywordSearch_$language_id",
 		"numberOfSuggestions":  5,
