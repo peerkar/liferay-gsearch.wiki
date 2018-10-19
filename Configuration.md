@@ -59,7 +59,6 @@ If you are using the custom Elasticsearch adapter, please use this one with an i
 ```
 [
 	{
-		"suggesterName": "phrase",
 		"suggesterType": "phrase",
 		"fieldName": "keywordSearch_$language_id.ngram",
 		"numberOfSuggestions":  5,
@@ -69,7 +68,6 @@ If you are using the custom Elasticsearch adapter, please use this one with an i
 		"realWordErrorLikelihood": "0.95f"
 	},
 	{
-		"suggesterName": "completion",
 		"suggesterType": "completion",
 		"fieldName": "keywordSearch_$language_id.suggest",
 		"numberOfSuggestions":  5
