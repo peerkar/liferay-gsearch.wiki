@@ -27,10 +27,13 @@ You can use the application without the custom Elasticsearch adapter but will lo
 | ---- | ---- | ---- |
 | com.liferay.portal.search.elasticsearch6.impl-GSEARCH-PATCHED.jar    |  2.0.6    | For DXP fixpack 2, please use the version 2.0.15 in the binaries folder |
 | gsearch-highlight-result-item-by-tag    |  3.0.0    | |
+| gsearch-query-contributor-geolocation | 3.0.0 | |
 | gsearch-mini-web     | 3.0.0     | |
 | gsearch-test-theme | 1.0.0 | |
 
 Notice that you __need to install a standalone Elasticsearch 6 server__ to use the custom adapter. That's because of the analyzer settings using stemmer filters which are not available in the embedded server.
+
+For the geolocation querycontributor you need and API key from http://ipstack.com. Configure in the System Settings.
 
 Other optional modules, like query contributors will be upgraded when platform features become available in 7.1.
 
