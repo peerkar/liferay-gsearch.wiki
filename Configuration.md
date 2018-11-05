@@ -295,12 +295,17 @@ The default configuration  below defines two should (OR) queries and one must qu
 				"localized": true,
 				"boost": 1,
 				"boostForLocalizedVersion": 1.1
+			},
+			{
+				"fieldName": "userName",
+				"localized": false,
+				"boost": 0.5
 			}
 		]
 	},
 	{
 		"queryType": "query_string",
-		"occur": "should",
+		"occur": "must",
 		"operator": "or",
 		"fuzziness": "",
 		"boost": 1,
@@ -322,8 +327,29 @@ The default configuration  below defines two should (OR) queries and one must qu
 				"localized": true,
 				"boost": 1,
 				"boostForLocalizedVersion": 1.1
+			},
+			{
+				"fieldName": "userName",
+				"localized": false,
+				"boost": 0.5
 			}
 		]
+	},
+	{
+		"queryType": "match",
+		"occur": "should",
+		"fieldName": "content",
+		"localized": false,
+		"operator": "and",
+		"type": "phrase",
+		"boost": "10",
+	},
+	{
+		"queryType": "term",
+		"occur": "should",
+		"fieldName": "assetTagNames.raw",
+		"boost": "0.5",
+		"value": "official"
 	},
 	{
 		"queryType": "wildcard",
