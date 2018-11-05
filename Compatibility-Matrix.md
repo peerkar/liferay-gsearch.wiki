@@ -16,20 +16,19 @@ You can use the application without the custom Elasticsearch adapter but will lo
 
 | Module | Recommended Version |
 | ---- | ---- |
-| gsearch-core-api     | 3.0.0     |
-| gsearch-core-impl    | 3.0.1     |
+| gsearch-core-api     | 4.1.0     |
+| gsearch-core-impl    | 4.1.0     |
 | gsearch-query-api     | 3.0.0     |
-| gsearch-web     | 3.0.1     |
+| gsearch-web     | 3.0.3     |
 
 ### Optional Modules
 
 | Module | Recommended Version | Notes |
 | ---- | ---- | ---- |
 | com.liferay.portal.search.elasticsearch6.impl-GSEARCH-PATCHED.jar    |  2.0.6    | For DXP fixpack 2, please use the version 2.0.15 in the binaries folder |
-| gsearch-highlight-result-item-by-tag    |  3.0.0    | |
-| gsearch-query-contributor-geolocation | 3.0.0 | |
-| gsearch-mini-web     | 3.0.0     | |
-| gsearch-test-theme | 1.0.0 | |
+| gsearch-highlight-result-item-by-tag    |  4.0.0    | |
+| gsearch-geolocation | 1.0.0 | |
+| gsearch-mini-web     | 3.0.1     | |
 
 Notice that you __need to install a standalone Elasticsearch 6 server__ to use the custom adapter. That's because of the analyzer settings using stemmer filters which are not available in the embedded server.
 
