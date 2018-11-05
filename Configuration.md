@@ -132,6 +132,8 @@ __Fields and values:__
 | icon          |        *         |                    Path to icon (not currently implemented). |
 | aggregations  |                  | Here you can aggregate values into a single type shown in the UI. See the default configuration as an example how you can aggregate multiple image formats to just one visible facet value "Image" |
 | isMultiValued |  *true, false*   |                             Allow selecting multiple values. |
+| multiValueOperator |  *or,and*   |                             Boolean operator being used when selecting multiple values. |
+
 
 Default configuration:
 
@@ -140,25 +142,26 @@ Default configuration:
 	{
 		"paramName": "entryClassName",
 		"fieldName": "entryClassName",
-		"isMultiValued": false,
-		"icon": "icons/icon-ddm-structure.png"
 	},
 	{
 		"paramName": "ddmStructureKey",
 		"fieldName": "ddmStructureKey",
 		"isMultiValued": true,
+		"multiValueOperator":  "or",
 		"icon": "icons/icon-ddm-structure.png"
 	},
 	{
 		"paramName": "fileEntryTypeId",
 		"fieldName": "fileEntryTypeId",
 		"isMultiValued": true,
+		"multiValueOperator":  "or",
 		"icon": "icons/icon-file-entry-type.png"
 	},
 	{
 		"paramName": "extension",
 		"fieldName": "extension",
 		"isMultiValued": true,
+		"multiValueOperator":  "or",
 		"icon": "icons/icon-file-extension.png",
 		"aggregations": [
 			{
@@ -191,18 +194,21 @@ Default configuration:
 		"paramName": "userName",
 		"fieldName": "userName",
 		"isMultiValued": true,
+		"multiValueOperator":  "or",
 		"icon": "icons/icon-user.png"
 	},
 	{
 		"paramName": "assetCategoryTitles",
 		"fieldName": "assetCategoryTitles",
 		"isMultiValued": true,
+		"multiValueOperator":  "and",
 		"icon": "icons/icon-category.png"
 	},
 	{
 		"paramName": "assetTagNames",
 		"fieldName": "assetTagNames.raw",
 		"isMultiValued": true,
+		"multiValueOperator":  "and",
 		"icon": "icons/icon-tag.png"
 	}
 ]
