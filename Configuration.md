@@ -362,3 +362,61 @@ The default configuration  below defines two should (OR) queries and one must qu
 	}
 ]
 ```
+
+## More Like This Portlet Configuration
+
+This portlet has to be put onto same page as an Asset Publisher, preferably the configured view page for the GSearch application. When a single content is show in the Asset Publisher, it shows a list related content based on the portlet configuration.
+
+Configuration is made from the portlet instance's configuration. Sample:
+
+__Query configuration__
+```
+[
+	{
+		"queryType" : "more_like_this",
+		"fields": [
+			{
+				"fieldName": "title",
+				"localized": true
+			},
+			{
+				"fieldName": "description",
+				"localized": true
+			},
+			{
+				"fieldName": "content",
+				"localized": true
+			},
+			{
+				"fieldName": "assetTagNames.raw",
+				"localized": false
+			}
+		],
+		"maxQueryTerms" : 25,
+		"minTermFreq" : 3,
+		"minDocFreq" : 5,
+		"maxDocFreq" : 100,
+		"minWordLength" : 0,
+		"maxWordLength" : 0,
+		"stopWords" : [],
+		"includeInput" : false,
+		"minimumShouldMatch" : "30%",
+		"boost": 2
+	}
+]
+```
+
+__Classnames to search__
+```
+[
+	"com.liferay.journal.model.JournalArticle", 
+	"com.liferay.document.library.kernel.model.DLFileEntry",
+	"com.liferay.message.boards.kernel.model.MBMessage",
+	"com.liferay.blogs.model.BlogsEntry",
+	"com.liferay.wiki.model.WikiPage"
+]
+```
+
+ 
+
+
