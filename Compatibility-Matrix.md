@@ -4,9 +4,9 @@ Below is the list of recommended module versions by portal version.
 
 If you are wondering what all those modules are, check the [modules](https://github.com/peerkar/liferay-gsearch/wiki/Project-Modules) page.
 
-Download the modules from [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries). The latest versions are in [latest](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest) folder whereas older versions can be found in the [archive](https://github.com/peerkar/liferay-gsearch/tree/master/binaries). The collection of modules in the latest folder should always be compatible with each other.
+Download the module binaries from [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries) where they are organized by portal version and fixpack / service pack.
 
-You can use the application without the custom Elasticsearch adapter but will lose many of the features like suggestions and for the most of all, configurable control over relevancy which comes because of full QueryStringQuery support. Remember to disable the autocompletion features from configuration is you don't use the custom adapter.
+You can use the application without the custom Elasticsearch adapter but will lose many of the features like suggestions and for the most of all, configurable field level control over relevancy which comes because of full QueryStringQuery support. Remember to disable the autocompletion features from configuration is you don't use the custom adapter.
 
 ## 7.1
 
