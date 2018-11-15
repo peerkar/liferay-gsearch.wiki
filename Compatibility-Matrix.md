@@ -29,6 +29,7 @@ You can use the application without the custom Elasticsearch adapter but will lo
 | gsearch-highlight-result-item-by-tag    |  4.0.0    | |
 | gsearch-geolocation | 1.0.0 | |
 | gsearch-mini-web     | 3.0.1     | |
+| gsearch-query-contributor-audience-targeting    |  4.0.0    | |
 
 Notice that you __need to install a standalone Elasticsearch 6 server__ to use the custom adapter. That's because of the analyzer settings using stemmer filters which are not available in the embedded server.
 
