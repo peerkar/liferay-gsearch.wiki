@@ -6,7 +6,7 @@ There's some basic documentation below but the ultimate source of information is
 
 If you are having problems with configuration (portlet stops working) it's usually because of malformed JSON. Please see the Tomcat log first, if you're having problems.  
 
-The most important one is the GSearch Core configuration as the application doesn't work at all it that's not done. An easy way to start is to copy the default configuration file from the [latest folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest) to LIFERAY_HOME/osgi/configs. Below are some instructions how to configure the core.
+The most important one is the GSearch Core configuration as the application doesn't work at all it that's not done. An easy way to start is to copy the default configuration files from the [binaries folder] (https://github.com/peerkar/liferay-gsearch/tree/master/binaries/) to LIFERAY_HOME/osgi/configs. Below are some instructions how to configure the core.
 
 Note that field names and values are __case sensitive__. Configuration syntax is JSON.
 
