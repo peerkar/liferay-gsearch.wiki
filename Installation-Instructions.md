@@ -2,13 +2,13 @@
 
 Whenever updating the modules, please __remove the old ones  before deploying the new ones__.
 
-Also, please check the configuration file for changes. You can find a default configuration file for the application version [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/core-config).
+Also, please check the configuration file for changes. You can find a default configuration files for your portal version [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries).
 
 ## Step 1 - Install Application Modules
 
 Find out the compatible module versions in [compatibility matrix](https://github.com/peerkar/liferay-gsearch/wiki/Compatibility-Matrix).
 
-Download following jars from [latest folder](https://github.com/peerkar/liferay-gsearch/tree/master/latest) and deploy:
+Download the following jars for your portal version from [binaries folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries) and deploy:
 
 * fi.soveltia.liferay.gsearch.core-api-VERSION.jar
 * fi.soveltia.liferay.gsearch.core-impl-VERSION.jar
@@ -31,11 +31,9 @@ Using custom adapter is not mandatory but if you want to use the query suggestio
 
 ### 7.1
 
-Download following jar from [latest folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/latest) and deploy:
+Download following jar from [binaries folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/) and deploy:
 
 * com.liferay.portal.search.elasticsearch6.impl-GSEARCH-PATCHED.jar
-
-The current version is based on adapter implementation version 2.0.5.
 
 Notice that you __have to__ install a standalone Elasticsearch 6 server to use the custom adapter. That's because of the analyzer settings, using stemmer filters which are not available in the embedded server.
 
@@ -43,7 +41,7 @@ Notice that you __have to__ install a standalone Elasticsearch 6 server to use t
 
 Using custom adapter is not mandatory but if you want to use the query suggestions and have a full control over query building and relevancy, you need to install this.
 
-Download following jar from [archive folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/archive) and deploy:
+Download following jar from [archive folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/7.0) and deploy:
 
 * com.liferay.portal.search.elasticsearch-VERSION-GSEARCH-PATCHED.jar
 
@@ -61,7 +59,7 @@ If you get errors in log and search doesn't work, please restart portal so that 
 
 After succesfully deploying the modules, GSearch portlet has to be configured. Otherwise it doesn't work.
 
-The easy and fast way to get this to work is to download the default configuration file for your core API module version **fi.soveltia.liferay.gsearch.core.configuration.GSearchCoreconfig** from [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/core-config/) and copy it to Liferay\_home\_folder/osgi/configs/
+The easy and fast way to get this to work is to download the default configuration files for your portal version from [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/) and copy those to Liferay\_home\_folder/osgi/configs/
 
 Application configuration can be found in Control Panel -> Configuration -> System Settings -> Other -> Gsearch Configuration.
 
