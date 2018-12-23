@@ -14,16 +14,17 @@ This project served many purposes for me. I wanted to experiment with SOY & Meta
 
 * Google like appearance and UX
 * Completely ajaxed interface (no page transitions)
-* 3 selectable search result layouts (image card layout available for files / image)
+* 5 selectable search result layouts
 * Sortable search results (not available in default Liferay search)
 * Bookmarkable searches with short urls which can easily be collected to Google Analytics
-* Autocompletion using aggregate query suggestions (phrase and completion suggesters)
+* Keyword suggestions (autocompletion) using aggregate query suggestions (phrase and completion suggesters)
 * Automatic alternate search 
 * Support for Boolean operators and Lucene syntax
-* JSON configuration for:
+* Full configuration over query building including:
     * Asset types to search for
-    * Facets to retrieve
+    * Facets (aggregations) to retrieve
     * Sort fields
+    * Conditional clauses like keyword matching 
     * Fields to search for and their boosting
     * Suggesters
     * etc.
@@ -32,5 +33,5 @@ This project served many purposes for me. I wanted to experiment with SOY & Meta
   *  Geolocation
 * Possibility to highlight result items based on your criteria.
 * Ability to include non-Liferay resources in the search results
-* Extendable
+* Many extension points to customize the application for different scenarios.
 * It's fast
