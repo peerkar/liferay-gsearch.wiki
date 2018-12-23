@@ -16,9 +16,9 @@ You can use the application without the custom Elasticsearch adapter but will lo
 
 | Module | Recommended Version |
 | ---- | ---- |
-| gsearch-core-api     | 4.1.0     |
-| gsearch-core-impl    | 4.1.0     |
-| gsearch-query-api     | 3.0.0     |
+| gsearch-core-api     | 5.0.0     |
+| gsearch-core-impl    | 5.0.0     |
+| gsearch-query-api     | 3.1.0     |
 | gsearch-web     | 3.0.3     |
 
 ### Optional Modules
@@ -26,16 +26,15 @@ You can use the application without the custom Elasticsearch adapter but will lo
 | Module | Recommended Version | Notes |
 | ---- | ---- | ---- |
 | com.liferay.portal.search.elasticsearch6.impl-GSEARCH-PATCHED.jar    |  2.0.6    | For DXP fixpack 2, please use the version 2.0.15 in the binaries folder |
-| gsearch-highlight-result-item-by-tag    |  4.0.0    | |
-| gsearch-geolocation | 1.0.0 | |
-| gsearch-mini-web     | 3.0.1     | |
-| gsearch-query-contributor-audience-targeting    |  4.0.0    | |
+| gsearch-highlight-result-item-by-tag    |  4.0.1    | |
+| gsearch-geolocation | 1.1.0 | |
+| gsearch-mini-web     | 4.0.0     | |
+| gsearch-more-like-this     | 1.0.0     | |
+| gsearch-audience-targeting    |  1.0.0    | |
 
 Notice that you __need to install a standalone Elasticsearch 6 server__ to use the custom adapter. That's because of the analyzer settings using stemmer filters which are not available in the embedded server.
 
 For the geolocation querycontributor you need and API key from http://ipstack.com. Configure in the System Settings.
-
-Other optional modules, like query contributors will be upgraded when platform features become available in 7.1.
 
 ## 7.0
 
