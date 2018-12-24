@@ -6,22 +6,22 @@ Core API module for the backend logic.
 Core Implementation module for the backend logic.
 
 ## gsearch-query-api 
-This module contains contains the extension for portal search API's StringQuery type, the QueryStringQuery query type.  
+This module contains contains extensions for portal search API, including support for decay function score query and a full implementation of Elasticsearch query string query types. 
 
 ## gsearch-web 
 UI module written using SOY & Metal.js.
 
 ## gsearch-mini-web 
-Miniportlet for adding a search field into a theme. Please see the gsearch-test-theme for an example.
+Miniportlet for adding a search field into a theme. Supports keyword and content suggesters. Please see the gsearch-test-theme for an example.
 
 ## gsearch-highligh-result-item-by-tag 
 An item highlighter example module adding possibility to highlight items on the result list if they have certain tags. This module is utilizing the GSearch  ResultItemProcessor API. 
 
-## gsearch-query-contributor-audience-targeting
-Audience Targeting module enabling result items boosting if they match current user's segments. This module is using the GSearch QueryContributor API
+## gsearch-audience-targeting
+Enables boosting of Audience Targeting segmented contents as well as to use Audience Targeting segments as query (clause) conditions.
 
 ## gsearch-geolocation
-This module includes tools to index geolocation data, watch the results on the Google Maps and make increase relevancy of contents geographically closer to you. This module is using the GSearch QueryContributor API
+This module includes tools to index geolocation data, watch the results on the Google Maps and make increase relevancy of contents geographically closer to you, using GSearch QueryContributor API
 
 ## gsearch-more-like-this
 This module shows a list of related contents for a content shown on an Asset Publisher. This is meant to be used on GSearch view page but can be used independently as long as GSearch core modules are installed. For configuration see https://github.com/peerkar/liferay-gsearch/wiki/Configuration#more-like-this-portlet-configuration  
