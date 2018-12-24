@@ -1,10 +1,10 @@
 ## Why Doesn't This Portlet Return the Same Search Results As the Standard Liferay Search Portlet?!
 
-To improve relevancy, the query in this portlet is constructed differently from the standard portlet. By default the qyeuery is targeted only to title, description and content fields (with localization support) and not for example tags, categories etc. which, I think, are generally better suitable for secondary facet filtering. You can fully customize the query building and behaviour with JSON configuration in the Control Panel / System Settings / GSearch Core.
+To improve relevancy, the query in this portlet is constructed differently from the standard portlet. For example, by default the query keywords are not matched to categorie which are generally better suitable for secondary facet filtering. You can fully customize the query building and behaviour with JSON configuration in the Control Panel -> System Settings -> GSearch.
 
 ## Do I Have to Use the Custom Search Adapter?
 
-No but then you loose pretty much all the good stuff improving the relevancy and also the possibility for autocompletion / keyword suggester functionality.
+No but then you loose pretty much all the good stuff improving the relevancy and also the possibility for autocompletion / keyword suggester functionality. Notably, Query String query type, looses most of its configuration options and field level configuration. 
 
 ## How Does the Suggester Work?
 
