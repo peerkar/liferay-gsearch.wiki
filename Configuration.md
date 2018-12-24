@@ -1,14 +1,12 @@
 ## General
 
-Every Liferay GSearch module has its' own configuration which can be found in Control Panel -> Configuration -> System Settings -> Other.
+Since GSearch core version 5, default configuration with examples are installed automatically.
 
 There's some basic documentation below but the ultimate source of information is the source code of this application and Elasticsearch documentation. 
 
-If you are having problems with configuration (portlet stops working) it's usually because of malformed JSON. Please see the Tomcat log first, if you're having problems.  
-
-The most important one is the GSearch Core configuration as the application doesn't work at all it that's not done. An easy way to start is to copy the default configuration files from the [binaries folder] (https://github.com/peerkar/liferay-gsearch/tree/master/binaries/) to LIFERAY_HOME/osgi/configs. Below are some instructions how to configure the core.
-
 Note that field names and values are __case sensitive__. Configuration syntax is JSON.
+
+If you are having problems with configuration (portlet stops working) it's usually because of malformed JSON. Please see the Tomcat log first, if you're having problems.  
 
 ## Available Variables
 
