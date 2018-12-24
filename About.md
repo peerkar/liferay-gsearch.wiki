@@ -20,10 +20,11 @@ This project served many purposes for me. I wanted to experiment with SOY & Meta
 * Keyword suggestions (autocompletion) using aggregate query suggestions (phrase and completion suggesters)
 * Automatic alternate search 
 * Support for Boolean operators and Lucene syntax
-* Full configuration over query building including:
+* Fully configurable:
     * Asset types to search for
     * Facets (aggregations) to retrieve
     * Sort fields
+    * Query building
     * Conditional clauses like keyword matching 
     * Fields to search for and their boosting
     * Suggesters
