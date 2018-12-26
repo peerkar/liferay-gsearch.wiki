@@ -6,7 +6,7 @@ Whenever updating the modules, please __remove the old ones  before deploying th
 
 Find out the compatible module versions in [compatibility matrix](https://github.com/peerkar/liferay-gsearch/wiki/Compatibility-Matrix).
 
-Download the following jars for your portal version from [binaries folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries) and deploy:
+Download the following __mandatory__ jars for your portal version from [binaries folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries) and deploy:
 
 * fi.soveltia.liferay.gsearch.core-api-VERSION.jar
 * fi.soveltia.liferay.gsearch.core-impl-VERSION.jar
@@ -23,9 +23,13 @@ After installing the easiest way to check that modules have been properly instal
 
 Check that status of all the modules is active.
 
-## Step 2 - Install the Custom Elasticsearch Adapter
+## Step 2 - Install Standalone Elasticsearch server 
 
-Using custom adapter is not mandatory but if you want to use the query suggestions and have the full control over query building and relevancy, you need to install this.
+https://dev.liferay.com/en/discover/deployment/-/knowledge_base/7-0/installing-elasticsearch
+
+## Step 3 - Install Custom Elasticsearch Adapter
+
+You can use the application with embedded Elasticsearch and without the custom Elasticsearch adapter but with limited feature set only. Keyword suggestions, field level query configuration, Query String query full support and Function Score queries, used for example for geolocation queries, only work with standalone Elasticsearch server and custom adapter.
 
 ### 7.1
 
@@ -53,9 +57,9 @@ Check from Gogo shell that the adapters was deployed properly. Please note that 
 
 If you get errors in log and search doesn't work, please restart portal so that the new adapter loads correctly.
 
-## Step 3 - Configuration
+## Step 4 - Configuration
 
-Default configurations will be applied automatically but to use features like geolocation, some values like Google Maps API key is needed. Check configurations in Control Panel -> Configuration -> System Settings -> Gsearch.
+Default, example configurations will be done automatically but to use features like geolocation, some values like Google Maps API key are needed. Check configurations in Control Panel -> Configuration -> System Settings -> Gsearch.
 
 ## Step 4 - View page
 
@@ -73,7 +77,7 @@ Download a compatible jar version from [binaries folder](https://github.com/peer
 
 * fi.soveltia.liferay.gsearch.audience.targeting-VERSION.jar
 
-After the module has been installed, enable segmented content boosting in Control Panel -> Configuration -> System Settings -> Other -> GSearch -> Audience Targeting Query Contributor.
+After the module has been installed, enable segmented content boosting in Control Panel -> Configuration -> System Settings -> GSearch -> Audience Targeting 
 
 With this feature you can boost results falling into current user's user segments. Boost factor can be adjusted in the configuration. Create test segments and contents having those segments and play with the boost to see, how it affects hits relevancy.
 
@@ -85,7 +89,7 @@ Download a compatible jar version from [binaries folder](https://github.com/peer
 
 * fi.soveltia.liferay.gsearch.query.geolocation-VERSION.jar
 
-After the module has been installed, please enable and tune modules in Control Panel -> Configuration -> System Settings -> Other -> GSearch -> Geolocation.
+After the module has been installed, please enable and tune modules in Control Panel -> Configuration -> System Settings -> GSearch -> Geolocation.
 
 With this feature you can boost results geographically closer to you and show results on Google Maps.
 
