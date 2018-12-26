@@ -8,7 +8,7 @@ This is the Google-like search application for Liferay CE & DXP. The code was or
 
 A lot has evolved since those days so don't expect the code to match the blog anymore.
 
-This project served many purposes for me. I wanted to experiment with SOY & Metal.JS (which are a really great combination), practise writing for OSGi but most importantly: I wanted to have a highly configurable, alternative search portlet for Liferay having support for Boolean operators and Lucene syntax and many other features currently missing in the standard search portlet, like autocompletion. I wanted to have a search portlet with better control over hits relevancy.
+This project served many purposes for me. I wanted to experiment with SOY & Metal.JS (which are a really great combination), practise writing for OSGi but more importantly: I wanted to have a better control over relevancy, support for Boolean operators and Lucene syntax as well keyword suggestions (autocompletion) and some other features missing in the standard search portlet.
 
 ## Application Features
 
@@ -17,10 +17,10 @@ This project served many purposes for me. I wanted to experiment with SOY & Meta
 * 5 selectable search result layouts
 * Sortable search results (not available in default Liferay search)
 * Bookmarkable searches with short urls which can easily be collected to Google Analytics
-* Keyword suggestions (autocompletion) using aggregate query suggestions (phrase and completion suggesters)
+* Keyword suggestions (autocompletion) using configurable aggregate suggester (phrase and completion suggesters)
 * Automatic alternate search 
 * Support for Boolean operators and Lucene syntax
-* Fully configurable:
+* Straight from UI configurable:
     * Asset types to search for
     * Facets (aggregations) to retrieve
     * Sort fields
@@ -35,4 +35,3 @@ This project served many purposes for me. I wanted to experiment with SOY & Meta
 * Possibility to highlight result items based on your criteria.
 * Ability to include non-Liferay resources in the search results
 * Many extension points to customize the application for different scenarios.
-* It's fast
