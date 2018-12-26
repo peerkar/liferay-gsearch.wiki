@@ -6,8 +6,6 @@ If you are wondering what all those modules are, check the [modules](https://git
 
 Download the module binaries from [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries) where they are organized by portal version and fixpack / service pack.
 
-You can use the application with embedded Elasticsearch and without the custom Elasticsearch adapter but with limited feature set only. Keyword suggestions, field level query configuration, Query String query full support and Function Score queries, used for example for geolocation queries, only work with standalone Elasticsearch server and custom adapter.
-
 ## 7.1
 
 * Tested against DXP GA1 (Fixpacks 0, 2)
