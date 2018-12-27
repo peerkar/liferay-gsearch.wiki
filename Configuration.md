@@ -28,12 +28,12 @@ __About fields and values:__
 | Key                     |  Supported values   |                                                  Explanation |
 | ----------------------- | :-----------------: | -----------------------------------------------------------: |
 | analyzer                |          *          | Applies only to completion type. Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/search-suggesters-completion.html). |
-| confidence              |          *          | Applies only to phrase type. Please see [ES docs]| type           | *phrase,completion* | Suggester type. [See ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters.html). |
+| confidence              |          *          | Applies only to phrase type. Please see [ES docs]|
+| type           | *phrase,completion* | Suggester type. [See ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters.html). |
 | field_name               |          *          |                            The name of the suggestion field. |
 | gram_size                |          *          | Applies only to phrase type. Please see [ES docs.](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html) |
 | max_errors               |          *          | Applies only to phrase type. Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
-| number_of_suggestions     |          *          |                        Maximum number of suggestion to show. |
-(https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
+| number_of_suggestions     |          *          |                        Maximum number of suggestion to show. | (https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
 | pre_highlight_tag |          *          |  Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
 | post_highlight_tag |          *          |  Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
 | real_word_error_likelihood |          *          | Applies only to phrase type. Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
