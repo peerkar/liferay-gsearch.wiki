@@ -12,9 +12,9 @@ If you are having problems with configuration (portlet stops working) it's usual
 
  Depending on the configuration, following variables can be used:
 
-* __$_keywords_$__ (Search keywords)
-* __$_language_id_$__ (Current user's language id, for example 'fi_FI'
-* __$_now_yyyy-mm-dd_$__ (Current time in format yyyy-MM-dd)
+* __$\_keywords\_$__ (Search keywords)
+* __$\_language_id\_$__ (Current user's language id, for example 'fi_FI'
+* __$\_now_yyyy-mm-dd\_$__ (Current time in format yyyy-MM-dd)
 
 
 ## Suggester Configuration
@@ -276,4 +276,3 @@ __Classnames to search__
 ```
 
  
-
