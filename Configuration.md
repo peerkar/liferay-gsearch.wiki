@@ -12,7 +12,9 @@ If you are having problems with configuration (portlet stops working) it's usual
 
  Depending on the configuration, following variables can be used:
 
-* __$language_id__ (Current user's language id, for example 'fi_FI'
+* __$_keywords_$__ (Search keywords)
+* __$_language_id_$__ (Current user's language id, for example 'fi_FI'
+* __$_now_yyyy-mm-dd_$__ (Current time in format yyyy-MM-dd)
 
 
 ## Suggester Configuration
@@ -25,381 +27,239 @@ __About fields and values:__
 
 | Key                     |  Supported values   |                                                  Explanation |
 | ----------------------- | :-----------------: | -----------------------------------------------------------: |
-| suggesterType           | *phrase,completion* | Suggester type. [See ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters.html). |
-| fieldName               |          *          |                            The name of the suggestion field. |
-| numberOfSuggestions     |          *          |                        Maximum number of suggestion to show. |
-| confidence              |          *          | Applies only to phrase type. Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
-| gramSize                |          *          | Applies only to phrase type. Please see [ES docs.](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html) |
-| maxErrors               |          *          | Applies only to phrase type. Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
-| realWordErrorLikelihood |          *          | Applies only to phrase type. Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
 | analyzer                |          *          | Applies only to completion type. Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/search-suggesters-completion.html). |
+| confidence              |          *          | Applies only to phrase type. Please see [ES docs]| type           | *phrase,completion* | Suggester type. [See ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters.html). |
+| field_name               |          *          |                            The name of the suggestion field. |
+| gram_size                |          *          | Applies only to phrase type. Please see [ES docs.](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html) |
+| max_errors               |          *          | Applies only to phrase type. Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
+| number_of_suggestions     |          *          |                        Maximum number of suggestion to show. |
+(https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
+| pre_highlight_tag |          *          |  Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
+| post_highlight_tag |          *          |  Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
+| real_word_error_likelihood |          *          | Applies only to phrase type. Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-suggesters-phrase.html). |
 
-If you don't want to use the custom Elasticsearch adapter (loosing much of the suggester functionalities), please use the configuration below. This uses the standard suggestion mapping.
+
+Default configuration for use with custom adapter and standalone Elasticsearch server is provided. If you don't want to use those (loosing much of the functionalities), please use the configuration below. This uses the standard suggestion mapping.
 
 
 ```
 [
 	{
-		"suggesterType": "phrase",
-		"fieldName": "keywordSearch_$language_id",
-		"numberOfSuggestions":  5,
+		"type": "phrase",
+		"field_name": "keywordSearch_$_language_id_$",
+		"number_of_suggestions":  5,
 		"confidence": "0.1f",
-		"gramSize": "2",
-		"maxErrors": "2.0f",
-		"realWordErrorLikelihood": "0.95f"
+		"gram_size": "2",
+		"max_errors": "2.0f",
+		"real_word_error_likelihood": "0.95f"
 	}
 ]	
 ```
-
-If you are using the custom Elasticsearch adapter, please use this one with an improved mapping and analysis:
-
-```
-[
-	{
-		"suggesterType": "phrase",
-		"fieldName": "keywordSearch_$language_id.ngram",
-		"numberOfSuggestions":  5,
-		"confidence": "0.1f",
-		"gramSize": "2",
-		"maxErrors": "2.0f",
-		"realWordErrorLikelihood": "0.95f"
-	},
-	{
-		"suggesterType": "completion",
-		"fieldName": "keywordSearch_$language_id.suggest",
-		"numberOfSuggestions":  5
-	}
-]	
-```
-
-
 
 ### Search Types  Configuration
 
-This configuration defines the asset types to search for.
+This configuration defines the asset types to search for. Default configuration is provided.
 
 __Fields and values:__
 
 | Key            | Supported values |                                            Explanation |
 | -------------- | :--------------: | -----------------------------------------------------: |
 | key            |        *         | This is used as a parameter key (what you see in URL). |
-| entryClassName |        *         | The class name to search for in "entryClassName" field |
-
-The default configuration:
-
-```
-[
-    {
-        "key": "web-content",
-        "entryClassName": "com.liferay.journal.model.JournalArticle"
-    },
-    {
-        "key": "file",
-        "entryClassName": "com.liferay.document.library.kernel.model.DLFileEntry"
-    },
-    {
-        "key": "discussion",
-        "entryClassName": "com.liferay.message.boards.kernel.model.MBMessage"
-    },
-    {
-        "key": "blog",
-        "entryClassName": "com.liferay.blogs.kernel.model.BlogsEntry"
-    },
-    {
-        "key": "wikipage",
-        "entryClassName": "com.liferay.wiki.model.WikiPage"
-    },
-    {
-        "key": "non-liferay-type-example",
-        "entryClassName": "non-liferay-type"
-    }
-]
-```
-
+| entry_class_name |        *         | The class name to search for in "entryClassName" field |
 
 ## Facets Configuration
 
-This configuration defines the facets in the secondary filter menu on the UI. You can add there any indexed field.
+This configuration defines the facets in the secondary filter menu on the UI. Default configuration is provided. You can add there any indexed field.
 
 __Fields and values:__
 
 | Key           | Supported values |                                                  Explanation |
 | ------------- | :--------------: | -----------------------------------------------------------: |
-| paramName     |        *         |                         Parameter key (what you see in URL). |
-| fieldName     |        *         |                                      The indexed field name. |
+| param_name     |        *         |                         Parameter key (what you see in URL). |
+| field_name     |        *         |                                      The indexed field name. |
 | icon          |        *         |                    Path to icon (not currently implemented). |
 | aggregations  |                  | Here you can aggregate values into a single type shown in the UI. See the default configuration as an example how you can aggregate multiple image formats to just one visible facet value "Image" |
-| isMultiValued |  *true, false*   |                             Allow selecting multiple values. |
-| multiValueOperator |  *or,and*   |                             Boolean operator being used when selecting multiple values. |
-
-
-Default configuration:
-
-```
-[
-	{
-		"paramName": "entryClassName",
-		"fieldName": "entryClassName",
-	},
-	{
-		"paramName": "ddmStructureKey",
-		"fieldName": "ddmStructureKey",
-		"isMultiValued": true,
-		"multiValueOperator":  "or",
-		"icon": "icons/icon-ddm-structure.png"
-	},
-	{
-		"paramName": "fileEntryTypeId",
-		"fieldName": "fileEntryTypeId",
-		"isMultiValued": true,
-		"multiValueOperator":  "or",
-		"icon": "icons/icon-file-entry-type.png"
-	},
-	{
-		"paramName": "extension",
-		"fieldName": "extension",
-		"isMultiValued": true,
-		"multiValueOperator":  "or",
-		"icon": "icons/icon-file-extension.png",
-		"aggregations": [
-			{
-				"key": "Image",
-				"values": "png,jpg,gif"
-			},
-			{
-				"key": "MS Word",
-				"values": "doc,docx"
-			},
-			{
-				"key": "MS Excel",
-				"values": "xls,xlsx"
-			},
-			{
-				"key": "MS Powerpoint",
-				"values": "ppt,pptx"
-			},
-			{
-				"key": "Video",
-				"values": "mp4,avi"
-			},
-			{
-				"key": "Audio",
-				"values": "mp3"
-			}
-		]
-	}, 
-	{
-		"paramName": "userName",
-		"fieldName": "userName",
-		"isMultiValued": true,
-		"multiValueOperator":  "or",
-		"icon": "icons/icon-user.png"
-	},
-	{
-		"paramName": "assetCategoryTitles",
-		"fieldName": "assetCategoryTitles",
-		"isMultiValued": true,
-		"multiValueOperator":  "and",
-		"icon": "icons/icon-category.png"
-	},
-	{
-		"paramName": "assetTagNames",
-		"fieldName": "assetTagNames.raw",
-		"isMultiValued": true,
-		"multiValueOperator":  "and",
-		"icon": "icons/icon-tag.png"
-	}
-]
-```
+| is_multivalued |  *true, false*   |                             Allow selecting multiple values. |
+| multivalue_operator |  *or,and*   |                             Boolean operator being used when selecting multiple values. |
 
 ## Sortfields Sample Configuration
 
-Sort fields. You can add there any indexed and sortable field. Translations need to be added to gsearch-core-api module localization file.
+Sort fields. Default configuration is provided. You can add there any indexed and sortable field. Translations need to be added to gsearch-core-api module localization file.
 
 __About fields and values:__
 
 | Key       | Supported values |                                                  Explanation |
 | --------- | :--------------: | -----------------------------------------------------------: |
 | key       |                  | Parameter key (what you see in URL). Used also for translation. |
-| fieldName |        *         |                            The name of the suggestion field. |
-| fieldType |       0-10       | Sort field type. Please see [Sort.java](https://github.com/liferay/liferay-portal/blob/master/portal-kernel/src/com/liferay/portal/kernel/search/Sort.java) for the available values. |
+| field_name |        *         |                            The name of the suggestion field. |
+| field_type |       0-10       | Sort field type. Please see [Sort.java](https://github.com/liferay/liferay-portal/blob/master/portal-kernel/src/com/liferay/portal/kernel/search/Sort.java) for the available values. |
 | default   |   true, false    |                               Is this the default sort field |
-
-```
-[
-	{
-		"key": "_score",
-		"fieldType":  0,
-		"default": true
-	},
-	{
-		"key": "title",
-		"fieldName": "localized_title_$language_id_sortable",
-		"fieldType":  3,
-	},
-	{
-		"key": "modified",
-		"fieldName": "modified_sortable",
-		"fieldType":  6,
-	}
-]	
-```
 
 ## Sample Query Configuration
 
-This defines the main query. You can have there just a single query or construct it of many queries. The supported types ("queryType") at the moment are query_string, match, term and wildcard. Please see the gsearch-core-impl module QueryBuilders code for more information.
+This defines the way a query from Liferay to Elasticsearch is being built. You can have there just a single query or construct it of many clauses. The supported types ("query_type") at the moment are query_string, match, multi_match, term, wildcard, more_like_this and decay_function_score.
 
-__About fields and values:__
+A single clause has three blocks:
+ * description: Just a description or notes for editors, not visible elsewhere.
+ * conditions: An array of conditions for the clause. If conditions are not met, the clause is not applied.
+ * clauses: An array of clauses
 
-| Key             |            Supported values            |                                                  Explanation |
-| --------------- | :------------------------------------: | -----------------------------------------------------------: |
-| queryType       | *query_string,  match, term, wildcard* | Query type. Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/query-dsl.html) |
-| occur           |          *must, should, not*           | Whether this clause must occur, should occur or should not occur |
-| operator        |               *and, or*                |                                                     Operator |
-| boost           |             [float value]              |                                     Boost value. Default 1.0 |
-| fuzziness       |                                        | Fuzziness. Please see [ES docs](https://www.elastic.co/guide/en/elasticsearch/guide/current/fuzziness.html) |
-| fields          |                                        |                             An array of fields to search for |
-| keywordSplitter |                                        |                                     For wildcard query only. |
-| valuePrefix     |                                        |                                     For wildcard query only. |
-| valueSuffix     |                                        |                                     For wildcard query only. |
-
-
-The default configuration  below defines two should (OR) queries and one must query. In the first, all the keywords have to match (AND) and it gets a boost of 3. In the second, any of the keywords can match and it gets only a boost of 1.5. Match to this query is the minimum requirement. The third query gives a boost of 1 if any of the keywords match the userName field. In other words, following results can be expected from this query configuration: documents matching all the keywords get to the top of the search results, documents matching just some of the keywords are secondary and any keywords matching the username are tertiary. 
-
+__A Simple example clause:__
 
 ```
-[
-	{
-		"queryType": "query_string",
-		"occur": "should",
-		"operator": "and",
-		"fuzziness": "",
-		"boost": 2,
-		"fields": [
-			{
-				"fieldName": "title",
-				"localized": true,
-				"boost": 1.1,
-				"boostForLocalizedVersion": 1.2
-			},
-			{
-				"fieldName": "description",
-				"localized": true,
-				"boost": 1,
-				"boostForLocalizedVersion": 1.1
-			},
-			{
-				"fieldName": "content",
-				"localized": true,
-				"boost": 1,
-				"boostForLocalizedVersion": 1.1
-			},
-			{
-				"fieldName": "userName",
-				"localized": false,
-				"boost": 0.5
-			}
-		]
-	},
-	{
-		"queryType": "query_string",
-		"occur": "must",
-		"operator": "or",
-		"fuzziness": "",
-		"boost": 1,
-		"fields": [
-			{
-				"fieldName": "title",
-				"localized": true,
-				"boost": 1.1,
-				"boostForLocalizedVersion": 1.1
-			},
-			{
-				"fieldName": "description",
-				"localized": true,
-				"boost": 1,
-				"boostForLocalizedVersion": 1.1
-			},
-			{
-				"fieldName": "content",
-				"localized": true,
-				"boost": 1,
-				"boostForLocalizedVersion": 1.1
-			},
-			{
-				"fieldName": "userName",
-				"localized": false,
-				"boost": 0.5
-			}
-		]
-	},
-	{
-		"queryType": "match",
-		"occur": "should",
-		"fieldName": "content",
-		"localized": false,
-		"operator": "and",
-		"type": "phrase",
-		"boost": "10",
-	},
-	{
-		"queryType": "term",
-		"occur": "should",
-		"fieldName": "assetTagNames.raw",
-		"boost": "0.5",
-		"value": "official"
-	},
-	{
-		"queryType": "wildcard",
-		"occur": "should",
-		"fieldName": "userName",
-		"boost": "0.5",
-		"keywordSplitter":  " ",
-		"valuePrefix":  "*",
-		"valueSuffix":  "*"
-	}
-]
+{
+	"description": "A sample, required (occur=match), phrase match clause targeted to title field and its localized version.",
+	"conditions": [],
+	"clauses": [
+               {
+                        "query_type": "match",
+                        "occur": "must",
+                        "query_configuration": {
+                                "boost": "1",
+                                "field_name": "title",
+                                "localized": true,
+                                "query": "$_keywords",
+                                "type": "phrase"
+                        }
+                }
+	]
+}
 ```
+
+
+__A complex clause example:__
+
+```
+{
+	"description": "Example of conditions stacking. If keywords match 'boostme' or 'boostyou' AND (see occur) user belongs to Audience Targeting segment id 123456, contents having all the words of  'raise me up' in title field get a boost by 10.",
+	"conditions": [
+		{
+			"handler_name": "keyword_match",
+			"occur": "must",
+			"handler_parameters": {
+				"keyword_splitter_regexp": "[ ,]+",
+				"match_type": "full_word",
+				"match_occur": "should",
+				"match_words": [
+					"boostme",
+					"boostyou"
+				]
+			}
+		},
+                {
+                        "handler_name": "audience_targeting_user_segments",
+                        "occur": "must",
+                        "handler_parameters": {
+	                        "user_segment_ids": [
+	                                123456
+	                        ]
+                        }
+                }
+	],
+	"clauses": [
+		{
+			"query_type": "match",
+			"occur": "should",
+			"query_configuration": {
+				"boost": "10",
+				"field_name": "title",
+				"operator": "and",
+				"query": "raise me up"
+			}
+		}
+	]
+}
+```
+
+
+The query configuration parameters are almost 1-1 mapped to standard Elasticsearch configuration parameters. For supported query types and details about parameters please see the query builder classes source code at https://github.com/peerkar/liferay-gsearch/tree/master/gsearch-core-impl/src/main/java/fi/soveltia/liferay/gsearch/core/impl/query/clause and Elasticsearch query DSL documentation at https://www.elastic.co/guide/en/elasticsearch/reference/6.1/query-dsl.html.
 
 ## More Like This Portlet Configuration
 
 This portlet has to be put onto same page as an Asset Publisher, preferably the configured view page for the GSearch application. When a single content is show in the Asset Publisher, it shows a list related content based on the portlet configuration.
 
-Configuration is made from the portlet instance's configuration. Sample:
+Configuration is made from the portlet instance's configuration. Sample values:
 
-__Query configuration__
+__Document UID Resolving Clause:__
+
 ```
 [
 	{
-		"queryType" : "more_like_this",
-		"fields": [
+		"description": "Get document matching UID.",
+		"conditions": [],
+		"clauses": [
 			{
-				"fieldName": "title",
-				"localized": true
-			},
-			{
-				"fieldName": "description",
-				"localized": true
-			},
-			{
-				"fieldName": "content",
-				"localized": true
-			},
-			{
-				"fieldName": "assetTagNames.raw",
-				"localized": false
+				"query_type": "query_string",
+				"occur": "must",
+				"query_configuration": {
+					"fields": [
+						{
+							"field_name": "entryClassName",
+							"localized": false,
+						}
+					],
+					"query": "$_keywords_$",
+				}
 			}
-		],
-		"maxQueryTerms" : 25,
-		"minTermFreq" : 3,
-		"minDocFreq" : 5,
-		"maxDocFreq" : 100,
-		"minWordLength" : 0,
-		"maxWordLength" : 0,
-		"stopWords" : [],
-		"includeInput" : false,
-		"minimumShouldMatch" : "30%",
-		"boost": 2
+		]
+	}
+]
+```
+
+__More Like This Query Clauses:__
+
+```
+[
+	{
+		"description": "MLT query.",
+		"conditions": [],
+		"clauses": [
+			{
+				"query_type": "more_like_this",
+				"occur": "must",
+				"query_configuration": {
+					"boost": 1,
+					"fields": [
+						{
+							"field_name": "title",
+							"localized": true
+						},
+						{
+							"field_name": "content",
+							"localized": false
+						},
+						{
+							"field_name": "assetTagNames.raw",
+							"localized": false
+						}
+					],
+					"include" : false,
+					"max_doc_freq" : 100,
+					"max_query_terms" : 25,
+					"max_word_length" : 0,
+					"min_doc_freq" : 4,
+					"min_term_freq" : 3,
+					"min_word_length" : 0,
+					"minimum_should_match" : "30%",
+					"stop_words" : []
+				}
+			}
+		]
+	},
+	{
+		"description": "Boost documents having tag 'official'.",
+		"conditions": [],
+		"clauses": [
+			{
+				"query_type": "term",
+				"occur": "should",
+				"query_configuration": {
+					"boost": "15",
+					"field_name": "assetTagNames.raw",
+					"query": "official"
+				}
+			}
+		]
 	}
 ]
 ```
@@ -416,5 +276,4 @@ __Classnames to search__
 ```
 
  
-
 
