@@ -8,7 +8,7 @@ No but then you loose pretty much all the good stuff improving the relevancy and
 
 ## How Does the Suggester Work?
 
-The suggester works by storing succesfull search keywords/phrases and offering them as autocompletion options. That's the way Google works, too.
+The suggester works by storing succesfull search keywords/phrases and offering them as autocompletion options. 
 
 Suggestions are bound to the portal instance (companyId) and to the UI language. 
 
@@ -23,5 +23,3 @@ Also remember, that the query suggester doesn't currently have any permissioning
 If you don't want to use the custom Elasticsearch adapter, you can run this also with an embedded server. However not only the custom adapter brings a lot of extra value to this search portlet, but it makes debugging and tweaking easy or in some cases, even possible. Please remember that using embedded server is not supported option in a production environment anyways.
 
 Installation instructions are [here](https://dev.liferay.com/discover/deployment/-/knowledge_base/7-0/installing-elasticsearch).
-
-ElasticHQ is an excellent lightweight Elasticsearch plugin for managing and monitoring indexes and Elastic cluster. Installation instructions [here](http://www.elastichq.org/support_plugin.html). After installation point your browser (by default) to http://localhost:9200/_plugin/hq/
