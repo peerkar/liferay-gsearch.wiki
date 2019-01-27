@@ -67,7 +67,7 @@ __Fields and values:__
 
 ## Facets Configuration
 
-This configuration defines the facets in the secondary filter menu on the UI. Default configuration is provided. You can add there any indexed field.
+This configuration defines the facets aggregated and available on the secondary filter menu on the UI. Default configuration is provided. You can add there any indexed field.
 
 __Fields and values:__
 
@@ -75,10 +75,12 @@ __Fields and values:__
 | ------------- | :--------------: | -----------------------------------------------------------: |
 | param_name     |        *         |                         Parameter key (what you see in URL). |
 | field_name     |        *         |                                      The indexed field name. |
+| translator_name     |        *         |                                      Facet translator identifier. See [ FacetTranslator API](https://github.com/peerkar/liferay-gsearch/blob/master/gsearch-core-api/src/main/java/fi/soveltia/liferay/gsearch/core/api/facet/FacetTranslator.java) |
+| allow_multiple_values     |        *         |  Can multiple values be selected. |
+| multi_value_operator     |        or\|and         |  Query operator for multiple values. |
+| filter_mode     |        pre\|post         |  Use pre or [post filtering](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-post-filter.html).|
 | icon          |        *         |                    Path to icon (not currently implemented). |
 | aggregations  |                  | Here you can aggregate values into a single type shown in the UI. See the default configuration as an example how you can aggregate multiple image formats to just one visible facet value "Image" |
-| is_multivalued |  *true, false*   |                             Allow selecting multiple values. |
-| multivalue_operator |  *or,and*   |                             Boolean operator being used when selecting multiple values. |
 
 ## Sortfields Sample Configuration
 
