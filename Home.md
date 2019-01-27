@@ -3,7 +3,7 @@
 ## Get Started
 
 * [About](https://github.com/peerkar/liferay-gsearch/wiki/About)
-* [Compatibility Matrix](https://github.com/peerkar/liferay-gsearch/wiki/Compatibility-Matrix)
+* [Compatibility](https://github.com/peerkar/liferay-gsearch/wiki/Compatibility)
 
 ## Documentation
 
