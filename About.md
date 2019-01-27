@@ -24,14 +24,13 @@ This project served many purposes for me. I wanted to experiment with SOY & Meta
     * Asset types to search for
     * Facets (aggregations) to retrieve
     * Sort fields
-    * Query building
-    * Conditional clauses like keyword matching 
+    * Rule based query building for example with keyword match support
     * Fields to search for and their boosting
     * Suggesters
     * etc.
-* Possibility to use contextual information to improve relevancy. Current modules:
+* Possibility to use user contextual information to improve relevancy. Current modules:
   *  Audience targeting
   *  Geolocation
-* Possibility to highlight result items based on your criteria.
+* Possibility to tag/highlight result items based on field matching.
 * Ability to include non-Liferay resources in the search results
 * Many extension points to customize the application for different scenarios.
