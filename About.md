@@ -10,7 +10,7 @@ A lot has evolved since those days so don't expect the code to match the blog an
 
 This project served many purposes for me. I wanted to experiment with SOY & Metal.JS (which are a really great combination), practise writing for OSGi but more importantly: I wanted to have a better control over relevancy, support for Boolean operators and Lucene syntax as well keyword suggestions (autocompletion) and some other features missing in the standard search portlet.
 
-## Application Features
+## Current Application Features
 
 * Google like appearance and UX
 * Completely ajaxed interface (no page transitions)
@@ -23,14 +23,13 @@ This project served many purposes for me. I wanted to experiment with SOY & Meta
 * Straight from UI configurable:
     * Asset types to search for
     * Facets (aggregations) to retrieve
-    * Sort fields
-    * Rule based query building for example with keyword match support
-    * Fields to search for and their boosting
+    * Sort fields (define any sortable field)
+    * Rule based query building engine with for example keyword matching support
+    * Fields to search for and their boostings
     * Suggesters
-    * etc.
 * Possibility to use user contextual information to improve relevancy. Current modules:
   *  Audience targeting
   *  Geolocation
 * Possibility to tag/highlight result items based on field matching.
 * Ability to include non-Liferay resources in the search results
-* Many extension points to customize the application for different scenarios.
+* Componented API and  modular design allowing to easily extend core functionalities or create other custom UI clients
