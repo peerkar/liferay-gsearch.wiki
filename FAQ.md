@@ -17,9 +17,3 @@ Obviously, after installing there are no stored queries, so you have to teach th
 Remember that search phrases are not persisted but are index time only. If you reindex, the options have to be rebuilt again. 
 
 Also remember, that the query suggester doesn't currently have any permissioning or filtering support.
-
-## Can I Use This With an Embedded Elasticsearch Server?
-
-If you don't want to use the custom Elasticsearch adapter, you can run this also with an embedded server. However not only the custom adapter brings a lot of extra value to this search portlet, but it makes debugging and tweaking easy or in some cases, even possible. Please remember that using embedded server is not supported option in a production environment anyways.
-
-Installation instructions are [here](https://dev.liferay.com/discover/deployment/-/knowledge_base/7-0/installing-elasticsearch).
