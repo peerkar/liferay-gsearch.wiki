@@ -1,14 +1,12 @@
 ## General
 
-Since GSearch core version 5, default configuration with examples are installed automatically.
+Since GSearch core version 5, default configuration with examples are installed automatically for all the modules.
 
-There's some basic documentation below but the ultimate source of information is the source code of this application and Elasticsearch documentation. 
+There's some basic documentation below but the ultimate source of information is the source code of this application and Elasticsearch documentation. For query configuration options, please also see the Elasticsearch Query DSL documentation.
 
-Note that field names and values are __case sensitive__. Configuration syntax is JSON.
+Configuration syntax is JSON and it should be noticed that the validity is not checked on configuration save. It is recommended to use some of the available online syntax checkers when changing the configuration. If you are having problems with configuration (portlet stops working) it's usually because of malformed JSON. Note also that field names and values are __case sensitive__.
 
-If you are having problems with configuration (portlet stops working) it's usually because of malformed JSON. Please see the Tomcat log first, if you're having problems.  
-
-## Available Variables
+## Available Configuration Variables
 
  Depending on the configuration, following variables can be used:
 
