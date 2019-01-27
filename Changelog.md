@@ -1,4 +1,51 @@
+* 2018-01-27
+* Core version 6.0.0
+* New default configurations for all modules with examples
+* Configurable post filtering support for facets.
+* Support for creating a facet filter from a asset vocabulary
+* Fixed duplicated hightlight fields definition
+* Configurable highlight fragments and snippets size
+* Moved everything localization related to the UI modules
+* Componented Param and Filter handlers to be more flexible
+* Support for FieldValueFactor function score query
+* Configurable view in context -setting
+* Configurable addition of redirect parameter
+* New contents suggestion mode for mini web
+* Finnish localization
+* New strip layout for More Like This portlet
+* Possibility to define a static entryClasspk for More Like This portlet
+* New additional fields module for indexing version counts to be used or boosting
+* Implemented geolocation module location information caching to reduce usage of service quota 
+* New better configurable item highlighter module replacing the old tag highlighter
+* Thumbnail result layout zoom "preview" on image hover.
+* Possibility to configure word filter for keyword suggestions to be indexed.
+
+## 2018-12-23
+* Streamlined custom Elasticsearch adapter installation: no more flooding to log
+* Configuration modularization. Added a possibility to override facets, query and assettypes configuration from  client calling the core
+* New default item builder. Now support for most asset types can added just by adding a configuration entry without a need to write a new result item builder.
+* More query type specific configuration options
+* New, extensible query condition rule support. In the first phase there's support for keyword matches and Audience Targeting segment conditions.
+* New content suggestions mode for Mini web portlet
+* Added more configuration options for More Like This portlet
+* New Audience Targeting integration. Now it's possible to use just the user segmenting as query conditions.
+* Changed configuration syntax more Elasticsearch configuration like.
+* Default configurations with examples are now set automatically on new install. Copying configuration files is not more needed
+
+## 2018-11-15
+* Audience Targeting query contributor for 7.1 now [available](https://github.com/peerkar/liferay-gsearch/tree/master/binaries)
+
+## 2018-11-05
+* New More Like This portlet using Elasticsearch MLT query. Google Maps result view. New facet selections bar.
+
+## 2018-10-20
+* [Geolocation query contributor for 7.1 is now available](https://github.com/peerkar/liferay-gsearch/tree/master/binaries).
+
+## 2018-09-17 
+* Custom adapter for __Elasticsearch 6.1.3__ on DXP 7.1 is now available.
+
 ## 2018-10-19
+
 * Added custom Elasticsearch 6.1.3 adapter for DXP 7.1 GA1 fixpack 2
  * Fixed analyzer setting for custom suggesters  
 
