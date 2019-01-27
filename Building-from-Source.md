@@ -10,4 +10,4 @@ To build project modules from source:
 3. If using Eclipse, do a Gradle refresh (in the context menu of Eclipse) for the *modules* directory.
 4. Build and deploy to you Liferay (DXP) installation
 
-If you want to have all the features and use the __custom Elasticsearch adapter__, please see [this repository](https://github.com/peerkar/gsearch-elasticsearch-adapter)
+The source code for custom Elasticsearch adapter can be found in my Liferay portal fork [here](https://github.com/peerkar/liferay-portal/tree/master/modules/apps/portal-search-elasticsearch6) in portal version and fixpack respective branches, prefixed with __gsearch__
