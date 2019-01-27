@@ -6,4 +6,4 @@ To create a new ResultItemProcessor:
 2. Create a service component implementing [ResultItemProcessor](https://github.com/peerkar/liferay-gsearch/blob/master/gsearch-core-api/src/main/java/fi/soveltia/liferay/gsearch/core/api/results/item/processor/ResultItemProcessor.java) interface.
 3. Deploy the module and refresh the *core-impl* bundle in case of problems
 
-See sample in [Item highlighter](https://github.com/peerkar/liferay-gsearch/tree/master/gsearch-highlight-result-item-by-tag).
+See sample [here](https://github.com/peerkar/liferay-gsearch/blob/master/gsearch-result-item-tagger/src/main/java/fi/soveltia/liferay/gsearch/resultitemtagger/results/item/processor/TaggerResultItemProcessor.java).
