@@ -1,4 +1,4 @@
-* 2018-01-27
+## 2018-01-27
 * Core version 6.0.0
 * New default configurations for all modules with examples
 * Configurable post filtering support for facets.
