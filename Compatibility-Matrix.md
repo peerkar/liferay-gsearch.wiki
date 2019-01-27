@@ -1,69 +1,7 @@
-# Recommended Module Versions by Portal Version
+You can find the available versions by portal version in [binaries folder](https://github.com/peerkar/liferay-gsearch/tree/master/binaries). Available versions have a custom Elasticsearch adapter provided.
 
-Below is the list of recommended module versions by portal version.
+Without the custom Elasticsearch adapter, the application works on most recent 7.0 and 7.1 CE versions. It might also work with older DXP versions than those provided
 
-If you are wondering what all those modules are, check the [modules](https://github.com/peerkar/liferay-gsearch/wiki/Project-Modules) page.
+If you plan and want to use the custom adapter on CE versions, you might have to customize the adapter more. You can find the custom adapter source code in my Liferay Portal fork at https://github.com/peerkar/liferay-portal. Select a respective GSearch branch and navigate to modules/apps/portal-search-elasticsearch6.
 
-Download the module binaries from [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries) where they are organized by portal version and fixpack / service pack.
-
-## 7.1
-
-* Tested against DXP GA1 (Fixpacks 0, 2)
-
-### Mandatory Modules
-
-| Module | Recommended Version |
-| ---- | ---- |
-| gsearch-core-api     | 5.0.0     |
-| gsearch-core-impl    | 5.0.0     |
-| gsearch-query-api     | 3.1.0     |
-| gsearch-web     | 3.0.3     |
-
-### Optional Modules
-
-| Module | Recommended Version | Notes |
-| ---- | ---- | ---- |
-| com.liferay.portal.search.elasticsearch6.impl-GSEARCH-PATCHED.jar    |  2.0.6    | For DXP fixpack 2, please use the version 2.0.15 in the binaries folder |
-| gsearch-highlight-result-item-by-tag    |  4.0.1    | |
-| gsearch-geolocation | 1.1.0 | |
-| gsearch-mini-web     | 4.0.0     | |
-| gsearch-more-like-this     | 1.0.0     | |
-| gsearch-audience-targeting    |  1.0.0    | |
-
-Notice that you __need to install a standalone Elasticsearch 6 server__ to use the custom adapter. That's because of the analyzer settings using stemmer filters which are not available in the embedded server.
-
-For the geolocation querycontributor you need and API key from http://ipstack.com. Configure in the System Settings.
-
-## 7.0
-
-The absolute minimum portal version requirement for this application is either Liferay DXP 7.0 SP5 or Liferay 7.0 CE GA6. 
-
-Application has been tested succesfully with:
- 
-* 7.0 CE GA6 
-* 7.0 CE GA7
-* 7.0 DXP SP5
-* 7.0 DXP SP6
-* 7.0 DXP SP7
-* 7.0 DXP SP8
-
-### Mandatory Modules
-
-| Module | Minimum Version |
-| ---- | ---- |
-| gsearch-core-api     | 2.1.1     |
-| gsearch-core-impl    | 2.1.1     |
-| gsearch-query-api     | 2.1.0     |
-| gsearch-web     | 2.1.1     |
-
-### Optional Modules
-
-| Module | Minimum Version | Notes |
-| ---- | ---- | ---- |
-| Custom Elasticsearch Adapter    | GSEARCH-PATCHED-2.1.24    | |
-| gsearch-highlight-result-item-by-tag    |  2.1.0    | |
-| gsearch-indexer-postprocessor    |  2.1.0    | |
-| gsearch-mini-web     | 2.1.0     | |
-| gsearch-query-contributor-audience-targeting | 2.1.0 | DXP only |
-| gsearch-query-contributor-geolocation | 2.1.0 | |
-| gsearch-test-theme | 1.0.0 | |
+If you are wondering what all those modules are, see the README files in respective module folders.
