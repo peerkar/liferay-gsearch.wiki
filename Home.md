@@ -5,14 +5,12 @@
 * [About](https://github.com/peerkar/liferay-gsearch/wiki/About)
 * [Screenshots](https://github.com/peerkar/liferay-gsearch/wiki/Screenshots)
 * [Compatibility Matrix](https://github.com/peerkar/liferay-gsearch/wiki/Compatibility-Matrix)
-* [Installation Instructions](https://github.com/peerkar/liferay-gsearch/wiki/Installation-Instructions)
 
 ## Documentation
 
 * [Changelog](https://github.com/peerkar/liferay-gsearch/wiki/Changelog)
 * [Configuration](https://github.com/peerkar/liferay-gsearch/wiki/Configuration) 
 * [FAQ](https://github.com/peerkar/liferay-gsearch/wiki/FAQ)
-* [Project Modules](https://github.com/peerkar/liferay-gsearch/wiki/Project-Modules)
 
 # Development
 
