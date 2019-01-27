@@ -22,4 +22,4 @@
 
 ## Credits
 
-* [Contributors](https://github.com/peerkar/liferay-gsearch/wiki/Contributors)
+* [Contributors](https://github.com/peerkar/liferay-gsearch/graphs/contributors)
