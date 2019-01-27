@@ -1,4 +1,4 @@
-## 2018-01-27
+## 2019-01-27
 * Core version 6.0.0
 * Backports for 7.0 SP8 and SP9 available (see binaries folder and 7.0 branch)
 * New default configurations for all modules with examples
