@@ -6,6 +6,8 @@ There's some basic documentation below but the ultimate source of information is
 
 Configuration syntax is JSON and it should be noticed that the validity is not checked on configuration save. It is recommended to use some of the available online syntax checkers when changing the configuration. If you are having problems with configuration (portlet stops working) it's usually because of malformed JSON. Note also that field names and values are __case sensitive__.
 
+You can find the default core configurations [here](https://github.com/peerkar/liferay-gsearch/tree/master/gsearch-core-impl/src/main/resources/configs)
+
 ## Available Configuration Variables
 
  Depending on the configuration, following variables can be used:
@@ -95,12 +97,14 @@ __About fields and values:__
 | field_type |       0-10       | Sort field type. Please see [Sort.java](https://github.com/liferay/liferay-portal/blob/master/portal-kernel/src/com/liferay/portal/kernel/search/Sort.java) for the available values. |
 | default   |   true, false    |                               Is this the default sort field |
 
-## Sample Query Configuration
+## Query Configuration
 
-This defines the way a query from Liferay to Elasticsearch is being built. You can have there just a single query or construct it of many clauses. The supported types ("query_type") at the moment are query_string, match, multi_match, term, wildcard, more_like_this and decay_function_score.
+This defines the way a query from Liferay to Elasticsearch is being built. 
+You can have there just a single query or construct it of many clauses. The supported types ("query_type") at the moment are query_string, match, multi_match, term, wildcard, more_like_this, decay_function_score and field_value_factor_function_score. See implemented query types [here](https://github.com/peerkar/liferay-gsearch/tree/master/gsearch-core-impl/src/main/java/fi/soveltia/liferay/gsearch/core/impl/query/clause)
 
-A single clause has three blocks:
+A single clause has four block:
  * description: Just a description or notes for editors, not visible elsewhere.
+ * enabled: A convenience on/off switch so that you can easily disable certain clauses.
  * conditions: An array of conditions for the clause. If conditions are not met, the clause is not applied.
  * clauses: An array of clauses
 
@@ -109,6 +113,7 @@ __A Simple example clause:__
 ```
 {
 	"description": "A sample, required (occur=match), phrase match clause targeted to title field and its localized version.",
+	"enabled": true,
 	"conditions": [],
 	"clauses": [
                {
@@ -132,6 +137,7 @@ __A complex clause example:__
 ```
 {
 	"description": "Example of conditions stacking. If keywords match 'boostme' or 'boostyou' AND (see occur) user belongs to Audience Targeting segment id 123456, contents having all the words of  'raise me up' in title field get a boost by 10.",
+	"enabled": true,
 	"conditions": [
 		{
 			"handler_name": "keyword_match",
@@ -178,7 +184,7 @@ The query configuration parameters are almost 1-1 mapped to standard Elasticsear
 
 This portlet has to be put onto same page as an Asset Publisher, preferably the configured view page for the GSearch application. When a single content is show in the Asset Publisher, it shows a list related content based on the portlet configuration.
 
-Configuration is made from the portlet instance's configuration. Sample values:
+Configuration is made from the portlet instance's configuration. Default configuration is provided. Below a sample:
 
 __Document UID Resolving Clause:__
 
