@@ -1,1 +1,0 @@
-See [Contributors page](https://github.com/peerkar/liferay-gsearch/graphs/contributors)
