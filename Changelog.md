@@ -1,3 +1,6 @@
+## 2019-01-29
+* Custom Elasticsearch adapters for CE versions now available. See them [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/7.1/custom-elasticsearch-adapter)
+
 ## 2019-01-27
 * Core version 6.0.0
 * Backports for 7.0 SP8 and SP9 available (see binaries folder and 7.0 branch)
