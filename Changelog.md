@@ -1,5 +1,5 @@
 ## 2019-01-29
-* Custom Elasticsearch adapters for CE versions now available. See them [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries/7.1/custom-elasticsearch-adapter)
+* Added custom Elasticsearch adapters for 7.0 and 7.1 CE and DXP versions. Find them [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries)
 
 ## 2019-01-27
 * Core version 6.0.0
