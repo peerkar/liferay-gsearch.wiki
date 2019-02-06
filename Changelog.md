@@ -1,3 +1,7 @@
+## 2019-02-06
+* New build with core version 6.1 available ("2019-02-06"). Find them for 7.0 and 7.1 [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries).
+* Facet translator api is now called Facet processor and extends the concept of facets so that by implementing your custom processor you can build composite facets of any kind.
+ 
 ## 2019-01-29
 * Added custom Elasticsearch adapters for 7.0 and 7.1 CE and DXP versions. Find them [here](https://github.com/peerkar/liferay-gsearch/tree/master/binaries)
 
