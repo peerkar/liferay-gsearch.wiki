@@ -3,7 +3,10 @@
 ## Get Started
 
 * [About](https://github.com/peerkar/liferay-gsearch/wiki/About)
-* [Compatibility](https://github.com/peerkar/liferay-gsearch/wiki/Compatibility)
+* [Installation](https://github.com/peerkar/liferay-gsearch/wiki/Installation)
+* [Configuration](https://github.com/peerkar/liferay-gsearch/wiki/Configuration)
+* [Modules](https://github.com/peerkar/liferay-gsearch/wiki/Modules)
+* [About Compatibility](https://github.com/peerkar/liferay-gsearch/wiki/Compatibility)
 
 ## Documentation
 
@@ -11,7 +14,7 @@
 * [Configuration](https://github.com/peerkar/liferay-gsearch/wiki/Configuration) 
 * [FAQ](https://github.com/peerkar/liferay-gsearch/wiki/FAQ)
 
-# Development
+## Development
 
 * [Adding a New Query Contributor](https://github.com/peerkar/liferay-gsearch/wiki/Adding-a-New-Query-Contributor)
 * [Adding Support for New Asset Types](https://github.com/peerkar/liferay-gsearch/wiki/Adding-Support-for-New-Asset-Types)
