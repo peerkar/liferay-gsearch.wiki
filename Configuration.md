@@ -17,5 +17,10 @@ There are configuration template variables available to inject to the queries. F
 
 To see all the available variables, enable debug logging on the `fi.soveltia.liferay.gsearch.core.impl.query.context`
 
+# Having Difficulties?
+
+This application is all about configuration. Configuration can be simple or very complex depending on your requirements. I've tried to provide example configuration on simple use cases but in case you are having problems, please feel free to leave a ticket. Thanks,,,
+
+
 
  
