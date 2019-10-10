@@ -26,7 +26,7 @@ __Note:__ if you don't do this step, you might have some search results but it w
 
 ## Step 5 - Configure
 
-Many features are disabled by default. Check configuration options in Control Panel -> System Settings -> Liferay GSearch. Defaults with examples are provided.
+Many features are disabled by default. Check configuration options in `Control Panel -> System Settings -> Liferay GSearch`. Defaults with examples are provided.
 
 That's all.
 
