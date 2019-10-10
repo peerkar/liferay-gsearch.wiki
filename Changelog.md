@@ -1,3 +1,8 @@
+## 2019-10-01
+
+* Liferay 7.2 upgrade
+* New React based search portlet
+
 ## 2019-06-13
 * [REST API available](https://github.com/peerkar/liferay-gsearch/tree/master/gsearch-rest)
 * Core API redesign to better support headless use cases.
