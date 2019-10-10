@@ -13,7 +13,7 @@ You can find the default core configurations [here](https://github.com/peerkar/l
 
 # Configuration Variables
 
-There are configuration template variables available to inject to the queries. For example to inject your current keywords you can use `* __$\_context.keywords\_$__`
+There are configuration template variables available to inject to the queries. For example to inject your current keywords you can use `$_context.keywords_$`
 
 To see all the available variables, enable debug logging on the `fi.soveltia.liferay.gsearch.core.impl.query.context`
 
