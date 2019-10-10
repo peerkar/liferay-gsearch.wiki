@@ -30,7 +30,7 @@ Many features are disabled by default. Check configuration options in Control Pa
 
 That's all.
 
-## Troubleshooting
+# Troubleshooting
 
 If it doesn't work, check the following:
 
@@ -41,7 +41,7 @@ If it doesn't work, check the following:
 
 If you are willing to contribute or have problems or questions, please feel free ping or file a ticket. I'm doing the project almost completely as a hobby, so the installation or configuration instructions are at times minimal. Sorry for that.
 
-## Important Note About Permissions
+# Important Note About Permissions
 
 This solution, as it is, relies only on the content specific permissions which are indexed in the Elastisearch index. It doesn't take the role inherited permissions into account.
 
