@@ -24,11 +24,13 @@ Create a page with friendly URL "/viewasset" on a same site as the search portle
 
 __Note:__ if you don't do this step, you might have some search results but it will break at some point.
 
-## Step 5 - Configure
+That's all.
+
+# Configuration
 
 Many features are disabled by default. Check configuration options in `Control Panel -> System Settings -> Liferay GSearch`. Defaults with examples are provided.
 
-That's all.
+Some modules, like the Open NLP and Learn to Rank related Click Tracking modules have external dependencies. Please see their project module folders for more information.
 
 # Troubleshooting
 
