@@ -1,5 +1,7 @@
 # General
 
+> **Important:** If you are building the modules by yourself and cannot see the 'Liferay GSearch' or 'category.gserch' option in the System settings, you are hit by this: https://issues.liferay.com/browse/LPS-98190.
+
 Please go through the configurations in `Control Panel -> System Settings -> Liferay GSearch` and see the module 
 specific instructions in their respective project folders.
 
